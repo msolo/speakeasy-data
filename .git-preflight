@@ -1,0 +1,23 @@
+{
+  // https://github.com/msolo/git-mg/blob/master/cmd/git-preflight/README.md
+  //
+  // Comments are allowed in JSONR; see github.com/msolo/jsonr for details.
+  "triggers": [
+    {
+      "name": "black",
+      "input_type": "args-existing",
+      "cmd": ["black"],
+      "includes": ["*.py"],
+      "excludes": []
+    },
+    {
+      "name": "nbstripout",
+      "input_type": "args-existing",
+      "cmd": ["nbstripout", "--keep-count"],
+      "includes": ["*.ipynb"],
+      "excludes": []
+    }
+
+
+  ]
+}

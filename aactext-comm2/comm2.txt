@@ -1,0 +1,1506 @@
+comm2_1	Good to see you!
+comm2_2	I hate you because you treat me rude.
+comm2_3	It is good to hear from you.
+comm2_4	Can you help me out with this project I have due tomorrow?
+comm2_5	I love your tie.
+comm2_6	I really enjoyed the dinner you prepared this evening.
+comm2_7	How are you doing today?
+comm2_8	Does that item contain any dairy products?
+comm2_9	I know it has been a while but it was good talking to you.
+comm2_10	I need your advice on what you think she would like.
+comm2_11	Your hair looks stupid.
+comm2_12	I'd like to make a withdrawal.
+comm2_13	I would like some fried with that.
+comm2_14	Has your wife gotten her PhD yet?
+comm2_15	She's so cute!
+comm2_16	I will let you know if I have a question.
+comm2_17	I tried to call you several times last weekend.
+comm2_18	We have had really nice weather lately.
+comm2_19	Let's go shopping tomorrow!
+comm2_20	Hasn't this train been really slow?
+comm2_21	That was fast.
+comm2_22	I want to go on the rollercoaster.
+comm2_23	Is there a sale?
+comm2_24	Mary what are you getting mom for her Birthday?
+comm2_25	I'll take the number two meal deal.
+comm2_26	Will you be getting off work soon?
+comm2_27	Are you familiar with our local cause?
+comm2_28	Do you carry this in navy?
+comm2_29	Why did you not bring any beer to this party?
+comm2_30	Is talking to a salesperson a waste of time?
+comm2_31	Thank you for the constructive criticism.
+comm2_32	Let's go shopping at that mall today.
+comm2_33	Have you been saving money in preparation for pregnancy?
+comm2_34	I will be paying with a credit card.
+comm2_35	Looks to be boring.
+comm2_36	Are you new to Chicago?
+comm2_37	I noticed your web site was down today.
+comm2_38	The weather is very nice today.
+comm2_39	Excuse me sir, do you have the time?
+comm2_40	I left my homework at home.
+comm2_41	So you're dead.
+comm2_42	I bet on the fifth horse.
+comm2_43	Want to get lunch today?
+comm2_44	How is school going?
+comm2_45	Do I need the receipt to return it?
+comm2_46	Will the final be open-book?
+comm2_47	May I have some napkins, please?
+comm2_48	Harry you want to go to the basketball game this weekend?
+comm2_49	Do you think they are missing registrations?
+comm2_50	You have a beautiful home.
+comm2_51	I was outside mowing the grass.
+comm2_52	How much will this test score be used to figure our grade?
+comm2_53	How are you doing on this sunny day?
+comm2_54	I love your new highlights.
+comm2_55	Do you want one like this?
+comm2_56	Earlier today were you talking to an acquaintance?
+comm2_57	Can I have a slice of pizza?
+comm2_58	Can you pass the salt?
+comm2_59	Has the number 82 come yet?
+comm2_60	I am just looking.
+comm2_61	Hello professor, it's good to see you are feeling better.
+comm2_62	I'm sorry, I don't have any extra money to give you.
+comm2_63	Would you like to go play a couple rounds of Mario Kart?
+comm2_64	Sorry, my foot slipped.
+comm2_65	That is a nice car you drive.
+comm2_66	Would that computer program work on my laptop computer?
+comm2_67	Mrs. McCarthy, where would you like for last night's homework to be put?
+comm2_68	I don't understand this.
+comm2_69	Are there any fees involved?
+comm2_70	Where is your jacket?
+comm2_71	That is a very nice dress.
+comm2_72	Did you borrow my shirt?
+comm2_73	I can see the good in this particular model, but I'm thinking that one over there looks more fit for me.
+comm2_74	I really didn't understand the lesson today.
+comm2_75	We are having pasta for dinner tonight.
+comm2_76	It is hard to believe that people actually do the things these magazines and tabloids say they do!
+comm2_77	Excuse me, you are in my way.
+comm2_78	Is it raining yet?
+comm2_79	This answer on the test is right and you marked it wrong.
+comm2_80	Talking with Mark has given me a huge headache.
+comm2_81	Did you see that game last night?
+comm2_82	I have depression.
+comm2_83	Do you have the time?
+comm2_84	How do I find the Safeway?
+comm2_85	I will meet you there at 2:00.
+comm2_86	Mr. Marcy I think I did really good on your exam today.
+comm2_87	Could you please explain the equation steps again?
+comm2_88	What kind of cameras do you have?
+comm2_89	I am going to the football game on Sunday.
+comm2_90	Are you going to defeat the Big Bananarama this time?
+comm2_91	Do you know where the nearest gas station is?
+comm2_92	Do you know if you guys have this skirt in a size 4?
+comm2_93	Hey, I need to make a withdrawal.
+comm2_94	Could you make me some breakfast?
+comm2_95	I will drive you to the doctor.
+comm2_96	I've found my cats always preferred the canned food to dry.
+comm2_97	There is a large spill on aisle five.
+comm2_98	Your hair looks so pretty like that.
+comm2_99	The basketball team looks good this year.
+comm2_100	Can you help me with this question?
+comm2_101	What have you been up to lately?
+comm2_102	Did you need anything while I'm there?
+comm2_103	Do you happen to know the time?
+comm2_104	No, I don't need any help, but thank you.
+comm2_105	How is your wife doing?
+comm2_106	Who is your favorite football player?
+comm2_107	Happy Mother's Day. I got something for you.
+comm2_108	We should hang out sometime.
+comm2_109	Could I have some extra ranch dressing with my mozzarella sticks?
+comm2_110	Did you like the movie you went to with the family?
+comm2_111	Can I write a paper for extra credit?
+comm2_112	When will you be taking your vacation?
+comm2_113	I can't wait until it gets nice out so I can start golfing again.
+comm2_114	We should get some coffee together sometime.
+comm2_115	The line starts over there.
+comm2_116	But now you want to eat my brains?
+comm2_117	I don't know what we should do today.
+comm2_118	I would like the spaghetti and meatballs with a water to drink.
+comm2_119	I feel a little naive for not knowing this.
+comm2_120	I am not interested, thank you.
+comm2_121	Have you thought about taking mom on a vacation?
+comm2_122	To you allow pets in your hotel rooms?
+comm2_123	I would like to shop longer and hope I have time before you close.
+comm2_124	Do you want to eat before or after the movie?
+comm2_125	How are you today?
+comm2_126	How long have you been married?
+comm2_127	Hello do you think you could assist me with a purchase?
+comm2_128	How much do you want to spend?
+comm2_129	I've been okay, kind of tired though.
+comm2_130	What is the word limit on this essay?
+comm2_131	I'm going to go to the bathroom.
+comm2_132	Do you have any beer-money?
+comm2_133	What time do you close?
+comm2_134	Mom would love the crystal flower vase for her birthday present.
+comm2_135	How much is my total?
+comm2_136	Where is the men's department?
+comm2_137	How are you doing today?
+comm2_138	I have a question about the assignment due next class.
+comm2_139	Dad is it okay that I stay out a little late tonight?
+comm2_140	What have you been up to lately, Daddy?
+comm2_141	When do you have to decide?
+comm2_142	Can I have a few extra napkins?
+comm2_143	How's it going?
+comm2_144	Would you like me to write a program or two to demonstrate the basics?
+comm2_145	Is the test tomorrow?
+comm2_146	I was always jealous of how mom treated you.
+comm2_147	Is there another way I could think about it, so I could understand it better?
+comm2_148	Mary I think you need to focus more on your schoolwork.
+comm2_149	Do you have a different size?
+comm2_150	What have you been studying in school?
+comm2_151	What do you think about the spiritual factor in making money?
+comm2_152	Are you going to any games this weekend?
+comm2_153	I had an argument with my husband last night.
+comm2_154	Can you come?
+comm2_155	I need advice about my love life.
+comm2_156	My mom was talking to a stranger.
+comm2_157	When is the last time you went out?
+comm2_158	I'm going to Mom's house for dinner at 6:00 on Friday.
+comm2_159	What time do you want me to wake you up tomorrow?
+comm2_160	What have you been up to lately?
+comm2_161	I love you.
+comm2_162	May I have a one day extension on my lab?
+comm2_163	Can I have an omelet?
+comm2_164	Could you get the dip from the refrigerator downstairs?
+comm2_165	Do you carry any smaller pots?
+comm2_166	Michelle, how have you the boys been doing?
+comm2_167	Do you want to go out somewhere later this week?
+comm2_168	Have you been talking to your mother lately?
+comm2_169	Not much has changed in my life recently.
+comm2_170	We haven't talked in a while.
+comm2_171	The weather is beautiful today.
+comm2_172	Could I have a straw?
+comm2_173	Leave me alone, I am browsing.
+comm2_174	There has been so much wind lately.
+comm2_175	My friend's mother isn't doing well and hospice has been called.
+comm2_176	Is there anything else I need to know or have with me before I sign up for an account?
+comm2_177	I will let you know if I need help.
+comm2_178	I hate the TV show Everybody Loves Raymond.
+comm2_179	Excuse me but do you have the time?
+comm2_180	Do you and dad want to go get some dinner at Ginright's?
+comm2_181	What is the date of the next exam?
+comm2_182	I hope you feel better.
+comm2_183	Do you pretty much just use Microsoft Office?
+comm2_184	I love you mom.
+comm2_185	Could you reduce the price please?
+comm2_186	Can you make me a hamburger without mustard?
+comm2_187	I finished that assignment you wanted me to do.
+comm2_188	I cannot wait till Friday.
+comm2_189	I want to cancel my account.
+comm2_190	I forgot to staple my homework.
+comm2_191	I'm cooking lunch right now.
+comm2_192	I mailed the paperwork last weekend.
+comm2_193	I wish people could be more compassionate towards one another.
+comm2_194	I'm going to the store.
+comm2_195	Are you going to the reunion?
+comm2_196	Mom what's the name of the city you were born in?
+comm2_197	I have been feeling sick today so I'm staying in bed.
+comm2_198	The weather is nice outside today, though I wouldn't mind having a bit of rain.
+comm2_199	Can you give me the crushed red pepper?
+comm2_200	There's a movie playing I want to see.
+comm2_201	It is good to see you today.
+comm2_202	Where is the children's section?
+comm2_203	Do you want me to do any shopping for you?
+comm2_204	I finished the assignment on time.
+comm2_205	We'll catch you next weekend then.
+comm2_206	Would you like to go to the movies on Friday evening?
+comm2_207	Have you experienced the same nastiness from Mark?
+comm2_208	How has your kid been doing?
+comm2_209	You need to brush your hair.
+comm2_210	I find it appalling that this shirt cost $25 when it was made in China by poor sweatshop workers not making enough to buy rice!!
+comm2_211	I am really impressed with the way you handled the bullying situation from last week.
+comm2_212	My boss sucks.
+comm2_213	I'm leaving at 6
+comm2_214	Your new house is beautiful.
+comm2_215	I think about you often and wish you were still with us.
+comm2_216	I would like my money back in the form of small bills, please.
+comm2_217	I am doing pretty well, Dad.
+comm2_218	Hey watch out for that blind kid.
+comm2_219	You look nice today.
+comm2_220	Hi how are you.
+comm2_221	Did you know she got married last month?
+comm2_222	Where did you buy that shirt at?
+comm2_223	I like your new hat.
+comm2_224	Your son is growing so fast!
+comm2_225	How much does it cost to make it larger?
+comm2_226	I like your new shirt.
+comm2_227	You look like you could use some help.
+comm2_228	We're just looking.
+comm2_229	Is this bus going to New York?
+comm2_230	I was talking to your mother and she said that would be a good idea.
+comm2_231	You dropped your wallet.
+comm2_232	I just finished with my classes.
+comm2_233	This store is very well organized.
+comm2_234	Excuse me, can you tell me where I would find canned pumpkin?
+comm2_235	I'd love your help fixing my car this evening after work.
+comm2_236	I'm having people over later.
+comm2_237	I was talking to your father the other day.
+comm2_238	What is the total balance in my bank account?
+comm2_239	Would you like me to take you out to dinner on your birthday?
+comm2_240	It's so hard to find anything in these stores sometimes.
+comm2_241	I love you very much.
+comm2_242	Will you adjust my grade to reflect your mistake?
+comm2_243	I just got into your class yesterday and I would like to make sure that I am now on your roster.
+comm2_244	I have had the most difficult day today.
+comm2_245	Would it be possible to take a make-up test if I'm sick on the day of the exam?
+comm2_246	Show me the money!!
+comm2_247	Your father told me that you and Jill moved to Florida.
+comm2_248	Did you see Grandma over the weekend?
+comm2_249	Will my sister be calling me this afternoon?
+comm2_250	What are you doing?
+comm2_251	I did not come home at three in the morning.
+comm2_252	I do not understand how you two can watch that television show and seriously appreciate it.
+comm2_253	Mom I'm so happy you got the job promotion.
+comm2_254	There is beer in the refrigerator.
+comm2_255	Did you get my letter?
+comm2_256	Is this yours?
+comm2_257	I like Egon the best.
+comm2_258	I went to the movies last night.
+comm2_259	I don't think I understand the question.
+comm2_260	How many months along are you?
+comm2_261	It really is warm today compared with yesterday.
+comm2_262	I would like to make a deposit.
+comm2_263	How's the afterlife treating you?
+comm2_264	How old is your daughter?
+comm2_265	I'll bet you $20 that the Washington Redskins are going to the Super Bowl.
+comm2_266	I think I did a good job on this report.
+comm2_267	I'm still working the same job I've been at.
+comm2_268	You sound cute.
+comm2_269	Where are your jeans?
+comm2_270	What topics are going to be on the test?
+comm2_271	When is the paper due?
+comm2_272	Why did the prices go up?
+comm2_273	I got a call from our brother.
+comm2_274	I love your necklace.
+comm2_275	Are you going to going to any games this weekend?
+comm2_276	What movie do you want to go see tonight?
+comm2_277	Did you watch the football game on Sunday?
+comm2_278	This question is kind of confusing.
+comm2_279	I haven't seen any interest payments credited to our account.
+comm2_280	I really enjoyed the book you recommended.
+comm2_281	So how goes your job hunt?
+comm2_282	Can you offer me any extra help with this assignment?
+comm2_283	Did you ever get that rash looked at by a doctor?
+comm2_284	I don't like baseball, it's just too slow of a sport for me.
+comm2_285	How much does this cost?
+comm2_286	Sir, you dropped this.
+comm2_287	How have you been?
+comm2_288	Did you have a good birthday?
+comm2_289	What's your name?
+comm2_290	What kind of bird is that over there?
+comm2_291	Do you think I have worked hard enough to earn the award?
+comm2_292	Yeah, I really like how those look.
+comm2_293	Hey, let me know when you are picking me up.
+comm2_294	When are you going out of town next?
+comm2_295	I went to the doctor's last week and have some news to tell you.
+comm2_296	I liked your new haircut.
+comm2_297	Did you look over your resume for those corrections I gave you?
+comm2_298	We're all going to the pool tonight.
+comm2_299	I just wanted to tell you that I really like that shirt you are wearing.
+comm2_300	What do we have to read for next week?
+comm2_301	You should try the lobster.
+comm2_302	The nearest hotel is located just two blocks from here, sir.
+comm2_303	I heard it was going to rain today.
+comm2_304	What time is your appointment?
+comm2_305	Will you get the oil in my car changed?
+comm2_306	I can't wait to watch you graduate.
+comm2_307	Will you be able to come into town for the party?
+comm2_308	Why do you need to transfer me to someone else?
+comm2_309	Do you mind if I borrow your PlayStation 3 game system adapter?
+comm2_310	Do you have any King Syrup for these complicated cookies?
+comm2_311	Weather is so hot for me.
+comm2_312	I don't know, I'm not a big fan of the deep dish rims, actually.
+comm2_313	No, I don't need any help.
+comm2_314	With all that's going on today, you should hope for the best but prepare for the worst.
+comm2_315	Can I get you to sign this?
+comm2_316	Nice weather we're having.
+comm2_317	Do you have a harder time starting on Mondays?
+comm2_318	Do you like this drawing I made?
+comm2_319	Please don't leave dirty dishes in the sink.
+comm2_320	Did you know he is moving?
+comm2_321	I'd like to make an order.
+comm2_322	I think I'm going to head to bed.
+comm2_323	I'm trying to place your accent and I think you might be from Texas.
+comm2_324	I am going to California soon to see my brother and my cousin.
+comm2_325	I saw your old friend in the park yesterday.
+comm2_326	On what floor is the Jewelry Department?
+comm2_327	Would you like to go with me?
+comm2_328	I'll be in town Memorial Day Weekend if you want to come visit.
+comm2_329	I prefer that you do not contact me again.
+comm2_330	You dropped your keys.
+comm2_331	Do you want me to pick up some food to take over there?
+comm2_332	I wish to make a withdrawal.
+comm2_333	What types of sauce do you offer?
+comm2_334	You looked so pretty in that dress.
+comm2_335	Do you need me to take care of that?
+comm2_336	Thank you for the advice.
+comm2_337	Do you have any finals left?
+comm2_338	You look like you might be lost.
+comm2_339	I like your dress.
+comm2_340	The train station is down the street and to the left.
+comm2_341	Would you grab that door for me?
+comm2_342	The assignment seems easy.
+comm2_343	Congratulations on winning the weight-lifting contest!
+comm2_344	Dinner was good last night.
+comm2_345	What are your plans for the weekend?
+comm2_346	When are you coming back to pick up the baby?
+comm2_347	Why were you talking to a stranger?
+comm2_348	May I make a deposit with you?
+comm2_349	Can we go in your car?
+comm2_350	Be careful!
+comm2_351	Have you ever been to the target range before?
+comm2_352	Why is this charge added?
+comm2_353	Where's the men's shoes section?
+comm2_354	I am your student of 2000 batch.
+comm2_355	What did you eat for lunch today?
+comm2_356	Can I drive your car?
+comm2_357	May I sit here?
+comm2_358	Do you mind if I move some of these tables around myself?
+comm2_359	The store is going to open at ten.
+comm2_360	It's so nice out today!
+comm2_361	Are we getting together for the holidays?
+comm2_362	You sons are growing up so quickly.
+comm2_363	This assignment taught me a lot.
+comm2_364	You need to call mom.  She is worried.
+comm2_365	I've been teaching a lot lately.
+comm2_366	This line is so long!
+comm2_367	How was your weekend?
+comm2_368	I'd rather go with the usual business plan.
+comm2_369	What type of test will it be?
+comm2_370	Hey there, you all seem awfully busy today.
+comm2_371	You need to exercise your obese dog.
+comm2_372	I find the new Bright Eyes album amazing!
+comm2_373	Sorry, I am not interested in this product.
+comm2_374	How warm should the pipes be before I can get the sensors loosened?
+comm2_375	Will you be on time?
+comm2_376	When date is this assignment due?
+comm2_377	Did you go to the party on Friday night?
+comm2_378	Will there be anything due next Friday?
+comm2_379	How's your daughter doing?  Any better?
+comm2_380	What brings you here?
+comm2_381	I can't talk right now.
+comm2_382	I will be over this Saturday for a visit.
+comm2_383	I got my haircut last weekend.
+comm2_384	Am I able to return my merchandise at this location?
+comm2_385	Can I have a receipt?
+comm2_386	Do you have this shirt in green?
+comm2_387	Talking to your teacher can be scary especially if you think you did something wrong.
+comm2_388	I love the new purse styles this season.
+comm2_389	Don't confuse opinion and fact, mother.
+comm2_390	May I go to the bathroom?
+comm2_391	This catsup tastes like dog.
+comm2_392	I really like that shirt!
+comm2_393	I need to know where I can find the men's department.
+comm2_394	I think the dresser has some scratches.
+comm2_395	He's extremely bright and dedicated to his work.
+comm2_396	Does this coupon work here?
+comm2_397	You are the best.
+comm2_398	Can you believe they went out to eat for all three meals?
+comm2_399	Arkansas Avenue is three blocks down on the right?
+comm2_400	How much does this cost?
+comm2_401	I heard she got married last month.
+comm2_402	Seems a good day today.
+comm2_403	I am going to try to sell this online.
+comm2_404	Let's eat someplace close by.
+comm2_405	I haven't had much German or Spanish practice in the last few years.
+comm2_406	I'm going to the store.
+comm2_407	Have you ever felt pressured talking to a salesman?
+comm2_408	Are you going to the fair this weekend?
+comm2_409	How is your family?
+comm2_410	Do you smell something funny?
+comm2_411	It is almost warm enough to start going to baseball games.
+comm2_412	Will this be on the final?
+comm2_413	Did you see where I left my homework?
+comm2_414	You provided us with the wrong pages for the homework last class.
+comm2_415	Will you give her a call tomorrow?
+comm2_416	Can I have it without tomatoes on it?
+comm2_417	Bro do you have a dollar I can borrow?
+comm2_418	Is there going to be a test tomorrow?
+comm2_419	Is there any way that we could negotiate a better price for me?
+comm2_420	I would like two of these, please.
+comm2_421	That's a tough decision to make.
+comm2_422	Could I please have a change for this 20?
+comm2_423	Can you offer a lower price?
+comm2_424	How have you been doing?
+comm2_425	That dress is so cute!
+comm2_426	We drove up yesterday to put flowers on her grave.
+comm2_427	What do you think about investing in Gold stocks?
+comm2_428	I would like to place an order.
+comm2_429	Mom said that you were eating a lot of dates.
+comm2_430	I need someone to co-sign on a loan.
+comm2_431	The screwdriver is in the drawer.
+comm2_432	Mom, how are you feeling today?
+comm2_433	You'll want to turn left at the next light.
+comm2_434	Go take a shower.
+comm2_435	Have you been singing lately?
+comm2_436	Those jeans do not look good.
+comm2_437	Can I get the door for you?
+comm2_438	I like Brazil.
+comm2_439	Hello, I'd like the chicken tenders, please.
+comm2_440	I need you to do something for me.
+comm2_441	What kind of music do you like?
+comm2_442	When you do not take your medication, how is it helping you to improve?
+comm2_443	The line starts back here.
+comm2_444	I have a deposit I would like to make.
+comm2_445	What's on your agenda for today?
+comm2_446	Can you call me when you get it?
+comm2_447	I'm not interested in computers.
+comm2_448	Want to go catch a matinee together?
+comm2_449	Are you coming by today?
+comm2_450	Thanks for all your help.
+comm2_451	Would you like to go out to the new brewpub for dinner?
+comm2_452	Do you have any plans for the weekend?
+comm2_453	What have you been up to lately?
+comm2_454	Dad, do you think I should get married?
+comm2_455	How is dance going?
+comm2_456	Is there a warranty or money back guarantee?
+comm2_457	I hope you decide against going back for another year.
+comm2_458	Why did this poem not rhyme?
+comm2_459	I miss you since you have been away so long.
+comm2_460	What is your recipe for birthday cake?
+comm2_461	Will you be over for the barbecue this weekend?
+comm2_462	Is it your bedtime yet?
+comm2_463	Bro I am so much better then you at baseball.
+comm2_464	That dinner was really good.
+comm2_465	I am making a Girl Scout deposit.
+comm2_466	I was trying to find office 703.
+comm2_467	What is my make-up work?
+comm2_468	Hello I think you might be able to assist me with a purchase.
+comm2_469	How much is this?
+comm2_470	She's pretty hot.
+comm2_471	Are you going on a hot date?
+comm2_472	When are you getting home?
+comm2_473	Have a nice day!
+comm2_474	Do you have a size 6?
+comm2_475	How are you?
+comm2_476	Hi, my name is Erin.
+comm2_477	What have I done that makes me less worthy of attention?
+comm2_478	The farmer's almanac said it supposed to be a cooler summer this year.
+comm2_479	Do you want to know how I've earned from home?
+comm2_480	This is a beautiful scarf!
+comm2_481	I would like to cash some checks.
+comm2_482	Harry the Lakers are the best team in the NBA right now.
+comm2_483	Get out of my room!
+comm2_484	How was your day at work?
+comm2_485	Yes, I could use your opinion if you have the time.
+comm2_486	Do you know what time it is?
+comm2_487	I like to shop at the mall.
+comm2_488	Will you be able to come out and stay with me if needed?
+comm2_489	It's a really nice day today, isn't it?
+comm2_490	Can we negotiate this price?
+comm2_491	How are you today?
+comm2_492	I learned today that there are actually several species of praying mantis.
+comm2_493	Do you need any other information?
+comm2_494	I've got an excuse to be signed.
+comm2_495	I miss my little darling niece.
+comm2_496	That bus almost hit you.
+comm2_497	What is the sale tax?
+comm2_498	Excuse me.
+comm2_499	What are you going to get when your truck craps out?
+comm2_500	I thought that the paper was easy to write.
+comm2_501	We hope you can attend the party.
+comm2_502	I seriously don't understand how people can be religious despite all the evidence that indicates how ridiculous those beliefs are.
+comm2_503	I like your new house.
+comm2_504	Do you want to see your grandson?
+comm2_505	What do you think of her?
+comm2_506	How do you feel about the weather?
+comm2_507	Can you come over for lunch next Tuesday?
+comm2_508	I miss hanging out with you, Dad.
+comm2_509	How long have you been living in Florida now?
+comm2_510	Do you have trouble understanding that, too?
+comm2_511	These prices are too high.
+comm2_512	What kind of food do you want to eat tonight?
+comm2_513	Let's have lunch tomorrow.
+comm2_514	What are you going to do over the weekend?
+comm2_515	Is there something I can help you with?
+comm2_516	Want to go to the auto wreckers sometime?
+comm2_517	Can I make some calls to family members or friends for you?
+comm2_518	When did this happen?
+comm2_519	Hey you look nice.
+comm2_520	The lawn looks nice.
+comm2_521	We're you able to find a dress for the wedding?
+comm2_522	I think I'm pretty much set, I have a lot of information to work with.
+comm2_523	I want to take you out to dinner on your birthday.
+comm2_524	Work is going very well.
+comm2_525	I really don't see how you are ready for the responsibilities of being a mother.
+comm2_526	Can you show me how to change a tire?
+comm2_527	When will I see you again?
+comm2_528	Can you tell me how to get to Avenue of the Americas?
+comm2_529	I don't like your girlfriend.
+comm2_530	You will get through this biopsy.
+comm2_531	You left your purse in the car.
+comm2_532	Hey how are you?
+comm2_533	Why do you always pick your nose?
+comm2_534	Will you please co-sign on a loan?
+comm2_535	Why do you steal from me in the form of service fees?
+comm2_536	How does the blind spot sensor actually work?
+comm2_537	Mondays are so difficult to get started.
+comm2_538	Can I borrow the car for a few minutes?
+comm2_539	Is it supposed to rain?
+comm2_540	I need to look at the menu longer before ordering.
+comm2_541	Hey there cousin, I heard that you managed to get a promotion at work.
+comm2_542	Why were you talking to my girlfriend the other day?
+comm2_543	Thank you for your help, I really appreciate it.
+comm2_544	Hey mom, today is mother's day, and I wanted to take you out somewhere to eat.
+comm2_545	I hear you have magic fingers.
+comm2_546	When are you going to text her again?
+comm2_547	I like the book, very interesting.
+comm2_548	I feel like you work far too many hours.
+comm2_549	Did you and Dad eat yet?
+comm2_550	Do you think I should apologize to him?
+comm2_551	Your double cheeseburgers taste like feet!
+comm2_552	The new movie is supposed to be very good.
+comm2_553	What time do you expect to get to Mom's house on Friday night?
+comm2_554	I'm really interested in an engagement ring for my girlfriend.
+comm2_555	Give me the number four value meal.
+comm2_556	Let's go see a movie on Friday night.
+comm2_557	The Dalai Lama is coming to speak at the University of Arkansas.
+comm2_558	I saw the latest episode of Grey's Anatomy last night.
+comm2_559	You look nice today.
+comm2_560	Hey, can I get a cigarette from you?
+comm2_561	She is on the phone talking to a salesperson.
+comm2_562	Do you feel your job is too stressful for you?
+comm2_563	Why would you want that phone?
+comm2_564	I'm going to the store.
+comm2_565	Would you come with me to take the dog to the vet tomorrow?
+comm2_566	What can my daughter do to improve her grade in your class?
+comm2_567	Is there anything I could do outside of class for extra credit?
+comm2_568	Nice weather we are having today.
+comm2_569	Do you have any more kids?
+comm2_570	I would like to cash this check.
+comm2_571	Are you planning on coming home for Christmas?
+comm2_572	What have you been doing with yourself?
+comm2_573	Have you been getting a lot of business today due to the upcoming holidays?
+comm2_574	I cannot come home for Thanksgiving.
+comm2_575	Hello, David, it's so good to see you again.
+comm2_576	Could you please assist me with proof-reading my proposal document?
+comm2_577	I am a size 6.
+comm2_578	When is that due?
+comm2_579	It's a cold one today.
+comm2_580	Did you attend the celebration this time?
+comm2_581	I need to make a large withdrawal today.
+comm2_582	Thank you for all the help you have given me over the years.
+comm2_583	Can I withdraw 20 bucks from my account?
+comm2_584	I'm glad to finally get a hold of you!
+comm2_585	Sorry I missed your call.
+comm2_586	What in the world do you see in her?
+comm2_587	Where did you get it cut at?
+comm2_588	What classes are you taking?
+comm2_589	Can you tell me where a Wells Fargo branch might be around here?
+comm2_590	How do you do?
+comm2_591	It's great to see you!
+comm2_592	What are your plans after college?
+comm2_593	The paper goods can be found in the last aisle of the store.
+comm2_594	How is your girlfriend doing?
+comm2_595	I submitted our puzzler to Car Talk.
+comm2_596	When is the paper due?
+comm2_597	Do you have any blueberry scones?
+comm2_598	I would like a double quarter pounder with cheese.
+comm2_599	Mama, I appreciate all the things you and Daddy taught us.
+comm2_600	How have you been?
+comm2_601	We had a wonderful time at the show last week.
+comm2_602	DO you want to go the park with me?
+comm2_603	Is there a home game this weekend?
+comm2_604	Have you seen Phil lately?
+comm2_605	I need to order some new checks.
+comm2_606	The kids are doing well.
+comm2_607	What is your name?
+comm2_608	Do you like when it rains?
+comm2_609	Will you go shopping with me?
+comm2_610	What do you think it's like for him when he sits alone in that apartment at night with all this stuff on his conscience?
+comm2_611	I saw the funniest commercial on TV the other day.
+comm2_612	Hey, I missed you.
+comm2_613	You should see the new car mom & dad got.
+comm2_614	I will be dining in.
+comm2_615	I've found that bra sizing formulas don't work as well as many think they do.
+comm2_616	Come home this weekend.
+comm2_617	When will the forty dollars be credited to my account?
+comm2_618	How much does this item cost?
+comm2_619	Want to order a pizza?
+comm2_620	Would you like to meet for lunch?
+comm2_621	Just because I haven't been dating as much lately doesn't mean I'm gay.
+comm2_622	Work was really tough today.
+comm2_623	When will the grades be available?
+comm2_624	I would like a double-double, lettuce and tomato only.
+comm2_625	Do you have any family in Texas that has been affected by the fires?
+comm2_626	Do you have a discount on that?
+comm2_627	You are simply gorgeous.
+comm2_628	Excuse me sir.
+comm2_629	That's an excellent suggestion, thank you.
+comm2_630	Can I call you back later after I eat dinner?
+comm2_631	Isn't she the cutest?
+comm2_632	What do I need to do to receive an A in your class?
+comm2_633	How many chapters do we have to read for tomorrow?
+comm2_634	What's the grade penalty for that?
+comm2_635	Now that was one hell of a game.
+comm2_636	It was a great weekend Mary.
+comm2_637	Do you know what time it is?
+comm2_638	Where are you working these days?
+comm2_639	Do you need to see my ID?
+comm2_640	When are you leaving?
+comm2_641	How might I go about applying for a mortgage loan with your bank?
+comm2_642	Can you please tell me what time it is?
+comm2_643	I hope you're doing well.
+comm2_644	I think I should have a higher grade than a B.
+comm2_645	Hi, it's good to see you here.
+comm2_646	How is school going?
+comm2_647	I am going to use that money to take a trip.
+comm2_648	Could you tell me about that one instead?
+comm2_649	Would you recommend a Bachelor's or an Associate's program?
+comm2_650	I think I'd like to have Subway for lunch today.
+comm2_651	I think the price of that car is a little steep.
+comm2_652	Do you happen to have the time?
+comm2_653	Do you need any help with that?
+comm2_654	Where are you going?
+comm2_655	I am doing well, thank you.
+comm2_656	I think I'll take it easy this afternoon.
+comm2_657	Where would I find the computers?
+comm2_658	Do you need any help power washing the house?
+comm2_659	What other colors does it come in?
+comm2_660	It has been so hot lately.
+comm2_661	Did you see mom & dad's new car?
+comm2_662	Thanks, but I can clean up after dinner.
+comm2_663	This assignment was more than a little bit difficult for me.
+comm2_664	You always have the best advice.
+comm2_665	I would like to try on these outfits.
+comm2_666	I started sewing and I'm proud of myself.
+comm2_667	I really like this weather we have been having.
+comm2_668	Shakespeare lived in Stratford Upon Avon.
+comm2_669	Do you have any of these in a different size?
+comm2_670	Why would you spend all day watching TV when there are so many wonderful things you can do outside?
+comm2_671	That new Xbox game you're playing is really cool.
+comm2_672	When are you planting your garden?
+comm2_673	I'm well, thanks.
+comm2_674	Would you have this in a different size in the back?
+comm2_675	Do you have this in a size smaller than 6?
+comm2_676	Do you want me to pick up your prescription?
+comm2_677	I want to come home for Christmas.
+comm2_678	I'd like to order some food.
+comm2_679	I'm looking for a computer with a big hard drive.
+comm2_680	I've used a budget for about four years or so.
+comm2_681	Do you feel like eating Subway for lunch today?
+comm2_682	Father, I have to discuss my investment options with you.
+comm2_683	Excuse me, I need to get through.
+comm2_684	Don't you think at this point, you should try to take it easy?
+comm2_685	Can I help you?
+comm2_686	I am lost looking for the museum.
+comm2_687	I love talking to a counterperson at the bank.
+comm2_688	Do you want to go shopping?
+comm2_689	When is the wedding?
+comm2_690	That car looks pretty awesome.
+comm2_691	Mom, I hope you are feeling better today.
+comm2_692	Am I really being a martyr in THIS situation?
+comm2_693	I love you.
+comm2_694	The school is down the road.
+comm2_695	I see this as a simple case of cause and reaction.
+comm2_696	Do you have any knee length strapless dresses in blue?
+comm2_697	Do you want to go out on Friday?
+comm2_698	I need a ride on Wednesday.
+comm2_699	Excuse me.
+comm2_700	I do not think it was right for you to talk to mother that way.
+comm2_701	Why should I do your chores for you?
+comm2_702	Have you seen what the weather is going to be like this weekend?
+comm2_703	Can you come by for dinner tomorrow night?
+comm2_704	Nice to meet you.
+comm2_705	Do you love to play video games?
+comm2_706	Michelle, it's been so long since I've seen you.
+comm2_707	I would like to have my own business one day.
+comm2_708	My feet are killing me.
+comm2_709	It's nice to see you decided in favor of it, but I would've taken a bit more time choosing which to go with.
+comm2_710	I am looking for a reliable car with high gas mileage.
+comm2_711	Is the weather nice?
+comm2_712	Excuse me, I believe we have not met.
+comm2_713	Do you have that in a larger size?
+comm2_714	I have to withdraw 20 bucks from my account.
+comm2_715	How was the trip?
+comm2_716	It looks as though it might rain today.
+comm2_717	What do you do for a living?
+comm2_718	The light switch in my hallway is broken.
+comm2_719	Are you still trying to get a place?
+comm2_720	Are you still working at the golf course?
+comm2_721	Thanks for making breakfast.
+comm2_722	Has anyone told you you're cute today?
+comm2_723	Did you paint from a photograph or were you there?
+comm2_724	What have you been up to?
+comm2_725	Do you know where you're going to live next year?
+comm2_726	How late are you open today?
+comm2_727	Isn't the weather nice?
+comm2_728	I would like to use my debit card for this purchase.
+comm2_729	How much did your house cost?
+comm2_730	I have my account information if you need it.
+comm2_731	What level are you?
+comm2_732	I will be able to submit my term paper early.
+comm2_733	You are a very good teacher.
+comm2_734	It is 2 o'clock.
+comm2_735	I have a fruit cup and a coffee.
+comm2_736	Today is such a beautiful day!
+comm2_737	Thank you for your time.
+comm2_738	My paper is going to be late by a day.
+comm2_739	Are you from around this area?
+comm2_740	When will you come visit us?
+comm2_741	What vegetarian dishes do you have?
+comm2_742	How are you?
+comm2_743	Could you please tell me what time it is?
+comm2_744	I regret being unable to attend the conference with you.
+comm2_745	Is there a particular restaurant you would like to go to or type of food you would like to eat?
+comm2_746	I have misplaced my homework.
+comm2_747	You stay on this road and stick to the left and eventually it's on the left side.
+comm2_748	How much does this cost?
+comm2_749	I'll be back around ten o'clock.
+comm2_750	I have the funniest story to tell you.
+comm2_751	When is the homework due?
+comm2_752	Are you coming to the party?
+comm2_753	Do you know where I could find the phones for sale?
+comm2_754	I may need some help with this assignment.
+comm2_755	Am I done?
+comm2_756	What do you want to do this weekend?
+comm2_757	Where can I find the winter coats?
+comm2_758	How was your weekend?
+comm2_759	Have you graduated yet?
+comm2_760	What grade would I need to get one the final to pass this class?
+comm2_761	I think I am improving.
+comm2_762	Have you graded my paper yet?
+comm2_763	Mr. Marcy will there be any extra credit chances this semester?
+comm2_764	I love you!
+comm2_765	It takes a lot of time.
+comm2_766	You said the assignment is due Friday.
+comm2_767	Don't you just love long lines?
+comm2_768	Could you give me a ride to the store after school today?
+comm2_769	Has business been slow or fast today?
+comm2_770	Can you tell me what time the store is closing?
+comm2_771	What time will you be arriving at the airport on Saturday?
+comm2_772	Do you want us to contact some roofing contractors for you?
+comm2_773	How much does it cost?
+comm2_774	Do you have this model in stock?
+comm2_775	My dog is being so bad today.
+comm2_776	The family reunion is in late July.
+comm2_777	Who are you dating?
+comm2_778	I was wondering if you could tell me why you went with that decision?
+comm2_779	Are you doing anything special today?
+comm2_780	Dad, I am getting married.
+comm2_781	I have finished the assignment.
+comm2_782	I will turn in my report about muck raking tomorrow.
+comm2_783	I wrote that paper last week.
+comm2_784	We should try to get together and go to the bar this Friday.
+comm2_785	May I borrow your red wrap dress for an evening function tonight?
+comm2_786	I'm going out to dinner tonight.
+comm2_787	Your room is a mess.
+comm2_788	Can I be helped here?
+comm2_789	How's the baby sleeping?
+comm2_790	How are you today?
+comm2_791	Don't you think the weather is beautiful today?
+comm2_792	What are you planning to do when you get out of high school?
+comm2_793	I need you to contact human resources and get my badge approved.
+comm2_794	Have you lived here all your life?
+comm2_795	Hey, I hear it's your birthday.
+comm2_796	Do you know what time it is?
+comm2_797	Do you remember taking me to McDonald's all the time?
+comm2_798	I do not want any free cable.
+comm2_799	Take care of your health mom.
+comm2_800	I borrowed sugar from the pantry, I'll bring more after I run to the store!
+comm2_801	The bathrooms are down the hall on the left.
+comm2_802	What have Tristan and Ariana been doing in Brazil?
+comm2_803	I would like to return this item.
+comm2_804	Will you give me the recipe you used for that delicious dessert?
+comm2_805	Hello, David, how have you been?
+comm2_806	When do you want to leave for the game?
+comm2_807	I got a really good book at the library.
+comm2_808	Have you seen any good movies lately?
+comm2_809	No, that's not a good phone to purchase.
+comm2_810	You're too cool.
+comm2_811	It was good to see you again.
+comm2_812	You look like you've gotten beat by an ugly stick!
+comm2_813	Thanks for being a good friend.
+comm2_814	Can you give me some mayonnaise on the side?
+comm2_815	We're going to fight the boys across the street.
+comm2_816	Hey, buddy, how's it goin'?
+comm2_817	Can I have more time to complete this assignment?
+comm2_818	Do you know who I am?
+comm2_819	What do you want me to bring to your house for Easter?
+comm2_820	Your flowers are lovely.
+comm2_821	Are you going to be going to the wedding?
+comm2_822	This order is "to go".
+comm2_823	It amazes me how you can be a teacher in this subject but not understand computer programming.
+comm2_824	Is the final exam cumulative?
+comm2_825	I do not particularly care for blue clothes.
+comm2_826	It's nice to meet you.
+comm2_827	Do you need help with that?
+comm2_828	Would you pick up some juice for me at the store?
+comm2_829	How are you?
+comm2_830	Did you receive those pictures I sent you?
+comm2_831	Mom, should I ask my girl to marry me?
+comm2_832	Can we get Indian food on Saturday?
+comm2_833	I'm not going to be able to come to the wedding.
+comm2_834	What have you been doing lately?
+comm2_835	I'm looking for bridesmaid dresses for my daughter's wedding.
+comm2_836	Where should I go to check in?
+comm2_837	No I wouldn't like anything, thank you!
+comm2_838	We gathered for mother's day this year.
+comm2_839	What are you doing tonight?
+comm2_840	Can you remember me?
+comm2_841	I'm just browsing.
+comm2_842	Could you please stop calling my house?
+comm2_843	How is your mother?
+comm2_844	What is your work schedule next week?
+comm2_845	Do you want to go with me and see if we can find some shoes?
+comm2_846	I would like to see this in a size nine.
+comm2_847	Can I help you find something or someone?
+comm2_848	After the conference, will you call and give me an overview and your opinion of it?
+comm2_849	It is really a nice day today.
+comm2_850	When do you think ya'll might be coming to Texas?
+comm2_851	I think the metallic shoes go better with that dress.
+comm2_852	When do you think is the best time to follow-up with JoJo?
+comm2_853	What games did you play, and how did you get so lucky?
+comm2_854	I know the house is a little bit of a mess, I hope you don't mind.
+comm2_855	Wow, looks like you have been quite busy today.
+comm2_856	I like your shirt today.
+comm2_857	Hi Dad, we're able to make dinner Friday in case you're making reservations.
+comm2_858	I will pay you back as soon as I can.
+comm2_859	Do you have the time?
+comm2_860	Why did you do that?
+comm2_861	Do you think the red shoes will clash too much with the dress?
+comm2_862	Are you still raising your own tomatoes?
+comm2_863	How are you?
+comm2_864	Would you kindly stop hitting me with that?
+comm2_865	I hope the test today isn't too hard.
+comm2_866	Excuse me.
+comm2_867	Where did you get your hair cut?
+comm2_868	I changed the O2 sensors on the Tahoe by myself, but it was tough getting them loosened from the exhaust pipes.
+comm2_869	Where would you like to go eat for mother's day?
+comm2_870	How does it work?
+comm2_871	Hey girl.
+comm2_872	I want to visit you soon.
+comm2_873	My sister called me on the phone this morning.
+comm2_874	Hey, I'm glad you came to visit.
+comm2_875	Were you able to grade the essays that were due last week?
+comm2_876	Why is the church having conflict and not following God's teachings in how to resolve the conflict?
+comm2_877	I went to see that movie.
+comm2_878	Do you have strawberry soda?
+comm2_879	His brother-in-law is a pilot, too.
+comm2_880	I like the red dress.
+comm2_881	You have only visited us once in 10 years.
+comm2_882	I am going to take the dog to the vet tomorrow.
+comm2_883	I hope you don't have a wallet like this already.
+comm2_884	I want this one.
+comm2_885	You are so hard working.
+comm2_886	I would like to make a deposit.
+comm2_887	Do you have names picked out?
+comm2_888	Excuse me, what time is it?
+comm2_889	What is your return policy?
+comm2_890	May I have a hamburger?
+comm2_891	What did they serve today?
+comm2_892	What fertilizer did you use on the lawn?
+comm2_893	This movie is really funny.
+comm2_894	How did you raise three children without any help?
+comm2_895	Would you like to come with me to get sushi?
+comm2_896	It will be good to see you over Christmas.
+comm2_897	The weather is really nice today.
+comm2_898	This line in so long.
+comm2_899	Are we going to ride bikes at the park with Maya?
+comm2_900	Did you order the book?
+comm2_901	Do you think it will rain tomorrow?
+comm2_902	Would you be willing to send me your recipes?
+comm2_903	Do you have any other work on that day?
+comm2_904	What is the difference between these two phones?
+comm2_905	Would you be able to help me find dansko clogs in a size 11?
+comm2_906	I miss you.
+comm2_907	How have you been doing?
+comm2_908	I wanted to try out my new Aerobie Pro tonight but it's getting dark.
+comm2_909	That calc homework was awful.
+comm2_910	May I email them to you if I can't make class?
+comm2_911	Could I possibly make up this test during office hours?
+comm2_912	I enjoyed your biology lecture today, it was very informative.
+comm2_913	We're going out of town next week.
+comm2_914	Hey.
+comm2_915	Will you come back and visit often?
+comm2_916	Do you need my help with anything?
+comm2_917	Hi, I'll have a small penne with meat sauce and a Caesar salad, please.
+comm2_918	Would you like to go to the movies Sunday afternoon?
+comm2_919	What is your name?
+comm2_920	Did you read the press release?
+comm2_921	He had a lot of pee in his pamper.
+comm2_922	I can't believe you are moving to Baltimore.
+comm2_923	I don't think you're really listening to me.
+comm2_924	I can put Windows XP on that computer if you need to use it.
+comm2_925	Do you think this is an acceptable way to write this program?
+comm2_926	Meet me by the pool at eleven o'clock.
+comm2_927	Have you ever seen an owl try to catch a squirrel?
+comm2_928	Excuse could you help me with this problem?
+comm2_929	Do you have this in a different color?
+comm2_930	Do you want a glass of wine with dinner?
+comm2_931	Excuse me, do you know where this store it?
+comm2_932	The amount on the bill is incorrect.
+comm2_933	I think you should have your roof repaired.
+comm2_934	I love your new haircut.
+comm2_935	How is Aunt Lorraine?
+comm2_936	It's nice to see you again!
+comm2_937	Can you wait, I have to answer the door?
+comm2_938	I'll be there around noon to take you to your appointment.
+comm2_939	Are you going to the family reunion?
+comm2_940	I like your motorcycle.
+comm2_941	Would you like me to take the water to the pool shop to get it tested?
+comm2_942	What is your name?
+comm2_943	Please accept my condolences on the loss of your father.
+comm2_944	Is air conditioning standard on that car?
+comm2_945	I need a long black dress for a formal event.
+comm2_946	What was it like being a teen mom?
+comm2_947	I have completed the assignment.
+comm2_948	Is that car on sale?
+comm2_949	Why are these purses so expensive?
+comm2_950	When did you get your license?
+comm2_951	What is the date of our final exam?
+comm2_952	Would you like help chopping the vegetables for dinner?
+comm2_953	Do you know the Autobiography of a Yogi?
+comm2_954	I really enjoy your class because it is very engaging of the students and keeps our attention focused.
+comm2_955	Jim it's good to see you again.
+comm2_956	You do not look so good.
+comm2_957	Are you really into sports, and if so, which ones?
+comm2_958	What do you think?
+comm2_959	The soda is on the other side of the store.
+comm2_960	I absolutely love your hair highlights! What salon do you get them done at?
+comm2_961	Do you have any soup today?
+comm2_962	The kids are doing fine.
+comm2_963	I have nothing to do this weekend.
+comm2_964	Hi, nice weather today!
+comm2_965	I saw a bird fly into the glass door several times too.
+comm2_966	I like chicken for dinner.
+comm2_967	Can you walk that far or do you need to call a cab?
+comm2_968	I will be arriving at the train station at 6:30.
+comm2_969	Do you have any plans this afternoon?
+comm2_970	Can you show me how to take the derivative of this equation?
+comm2_971	You won't believe what happened yesterday!
+comm2_972	Where did you get it?
+comm2_973	Would you please check the air pressure in my tires?
+comm2_974	I would like a rare hamburger, please.
+comm2_975	It took me six hours to do the take-home test.
+comm2_976	Life keeps throwing me curve balls.
+comm2_977	I'm excited about the award.
+comm2_978	Hey there, I saw that you managed to win some money at the casino, and I wanted to congratulate you.
+comm2_979	May I deposit this?
+comm2_980	What is for dinner?
+comm2_981	If my car won't start, can I borrow your work van?
+comm2_982	For some reason, this Mother's Day has been the worst I've had since you passed away, I've been thinking about you all day.
+comm2_983	Why did you do that?
+comm2_984	Talking to a stranger can be a very awkward situation.
+comm2_985	When do you think it will rain?
+comm2_986	I got you a shirt similar to that.
+comm2_987	Have you seen that?
+comm2_988	Would you like my help cooking dinner?
+comm2_989	How long do you figure that will take?
+comm2_990	How was work today?
+comm2_991	I think I probably got a B, though of course I hope to get an A.
+comm2_992	I hope your game goes well.
+comm2_993	My favorite subject is history, that is why I like your class.
+comm2_994	Excuse me sir, do you know how to get to Staples Center from here?
+comm2_995	Do you need help with your packages?
+comm2_996	I think I need more time to complete this assignment.
+comm2_997	I'd like to make a deposit into my checking account.
+comm2_998	Do you know what time it is?
+comm2_999	We are just looking.
+comm2_1000	Do you think we have similar personalities?
+comm2_1001	Have you ever just started talking to a counterperson while ordering your fast food?
+comm2_1002	I like this shirt in purple.
+comm2_1003	Do you want to play that again?
+comm2_1004	Do you want to go to the movies?
+comm2_1005	I saw your friend the other day.
+comm2_1006	What's your name, sir?
+comm2_1007	What is your name?
+comm2_1008	What are we going to do on our vacation?
+comm2_1009	You're an idiot.
+comm2_1010	I found this item on the sales rack but I believe it was incorrectly placed.
+comm2_1011	Are we going out tonight after going to the gym?
+comm2_1012	Do you want to go and get some lunch?
+comm2_1013	Do you want to go for a walk tonight?
+comm2_1014	Excuse me, please.
+comm2_1015	That car is on sale for 54,000.00.
+comm2_1016	This is my favorite store in the mall.
+comm2_1017	Did you sign my consent form for me?
+comm2_1018	I have the weekend off.
+comm2_1019	Did I misunderstand something when I opened the account?
+comm2_1020	You need a new motherboard.
+comm2_1021	What time is it?
+comm2_1022	I have no idea which pair of shoes would go best with my new dress.
+comm2_1023	Your hair looks great.
+comm2_1024	Have you ever been to the boat house restaurant?
+comm2_1025	May I come over and rake the leaves in your yard?
+comm2_1026	Dude, we need to go backpacking again this summer.
+comm2_1027	What is the normal amount to tip at this place?
+comm2_1028	When is this assignment due?
+comm2_1029	You should get a 5-speed turbo diesel if you're trying to be eco-friendly.
+comm2_1030	Can you help me fix my bicycle?
+comm2_1031	Here is my assignment.
+comm2_1032	I found the poem quite interesting!
+comm2_1033	Mom told me you bought a new car.
+comm2_1034	Provided that we leave now, we'll make it on time.
+comm2_1035	What was the question?
+comm2_1036	It is a very rough first draft.
+comm2_1037	Did you catch the Spartacus prequel?
+comm2_1038	What are you doing tomorrow?
+comm2_1039	Could you test this power supply for me?
+comm2_1040	We're starting that book next week.
+comm2_1041	Do you have any plans for dinner?
+comm2_1042	Jim how is your wife doing?
+comm2_1043	How are you doin'?
+comm2_1044	I got my hair cut by the guy who does Jennifer Aniston's hair.
+comm2_1045	When will you need it?
+comm2_1046	Do you want to go out for coffee?
+comm2_1047	Would you please deposit this check into my account?
+comm2_1048	Hey I like to play the Wii game a lot.
+comm2_1049	I'm finding the lessons to be easier.
+comm2_1050	I am planning to attend the French conversation class on Wednesday evening.
+comm2_1051	Would you recommend going back to school?
+comm2_1052	How are the cats?
+comm2_1053	I need to use the restroom.
+comm2_1054	Good luck at work tomorrow.
+comm2_1055	Why do you always eat all of the jello?
+comm2_1056	We should go see what Grandma wants.
+comm2_1057	Do you know where the nearest pay phone is?
+comm2_1058	My computer crashed over the weekend.
+comm2_1059	Hey dad, I managed to get two tickets to the cowboy's game this Sunday.
+comm2_1060	The water in the pool looks a little low.
+comm2_1061	I'm just browsing.
+comm2_1062	Yeah, I'll play Mario Kart with you.
+comm2_1063	Can you call back later?
+comm2_1064	I need you to do something.
+comm2_1065	Can I get a couple ranch dressings to go?
+comm2_1066	Do you have anything else?
+comm2_1067	Do you think I am improving?
+comm2_1068	Can I borrow your sweater?
+comm2_1069	We are moving next week.
+comm2_1070	Do you need a hand?
+comm2_1071	Are you free on Wednesday night?
+comm2_1072	I watched that show over the weekend.
+comm2_1073	What's for dinner?
+comm2_1074	I'm glad to see you're doing well!
+comm2_1075	Where do you get your hair cut?
+comm2_1076	Did the eye doctor appointment go well?
+comm2_1077	When are you going to start serving fried okra?
+comm2_1078	It is important that you take the medication exactly as prescribed by your doctor.
+comm2_1079	Can I have that in all ones?
+comm2_1080	Hello sir, how are you today?
+comm2_1081	We are going to plan a party for mom and dad.
+comm2_1082	How are you?
+comm2_1083	What have you been doing at work lately?
+comm2_1084	Did you want to go to the movies tomorrow?
+comm2_1085	I'm having a great time at the college I'm attending.
+comm2_1086	I will stop by your place in about thirty minutes.
+comm2_1087	Thank you, that's exactly what I needed to know.
+comm2_1088	It's one of your best paintings.
+comm2_1089	I would like $50 back, please.
+comm2_1090	How does this shirt look on me?
+comm2_1091	Do you mind if I borrow your car to go to the store?
+comm2_1092	I have some questions on this assignment.
+comm2_1093	Hey, can I go to the restroom?
+comm2_1094	Have you spoken to my brother lately?
+comm2_1095	Have a nice day.
+comm2_1096	Why do you have to be such an ass?
+comm2_1097	Did you know that someone put a rock through my car window?
+comm2_1098	Did you get my message?
+comm2_1099	How is dad?
+comm2_1100	This item doesn't have a price tag on it.
+comm2_1101	What are you up to?
+comm2_1102	Yes, I've seen that show.
+comm2_1103	Good morning.
+comm2_1104	I got my associate degree a couple years ago.
+comm2_1105	I saw you talking to your sister and your cousin.
+comm2_1106	Where are your car keys?
+comm2_1107	This train has been really slow.
+comm2_1108	Yeah, I'll watch the baby for you.
+comm2_1109	Excuse me, sir, you dropped your wallet.
+comm2_1110	We can go watch the new movie today.
+comm2_1111	I uploaded the assignment before the deadline.
+comm2_1112	How is your son?
+comm2_1113	Your hair looks nice today.
+comm2_1114	How did you get to that answer?
+comm2_1115	Does the Chicken Cesar Salad come with grilled or fried chicken?
+comm2_1116	Will you watch me walk into the house?
+comm2_1117	Tell me what classes you are taking.
+comm2_1118	I do not understand how to use the ATM.
+comm2_1119	Would you reconsider my grade if I made a small change?
+comm2_1120	Please don't leave your dirty clothes in the bathroom.
+comm2_1121	Why do you play this boring game so much?
+comm2_1122	I don't care about fancy options on a car, I just want it to be reliable and safe.
+comm2_1123	Where is the restroom?
+comm2_1124	You should not worry about that.
+comm2_1125	Do you want to see the new movie?
+comm2_1126	The price was blacked out, so I don't know how much it is.
+comm2_1127	What's for dinner?
+comm2_1128	Could I have some napkins please?
+comm2_1129	I will be ordering for a large group and I need to make sure we have seating as close together as possible.
+comm2_1130	I think that Bin Laden is really dead.
+comm2_1131	What time do you want us to meet you there?
+comm2_1132	I need to buy a smaller car.
+comm2_1133	Do you think I'm making the right decision?
+comm2_1134	You got a phone call while you were out.
+comm2_1135	I'm home.
+comm2_1136	Mom, I am thinking of asking my girl to marry me.
+comm2_1137	I really want to play videogames.
+comm2_1138	The bathroom is at the back of the store, next to the shoe section.
+comm2_1139	The bookstore you are looking for is just up the street a bit.
+comm2_1140	I don't agree with the grade you gave me.
+comm2_1141	I am so tired from being up late last night.
+comm2_1142	Can you make it to the party on Friday?
+comm2_1143	I noticed you were reading the sports page in the newspaper.
+comm2_1144	Mary, didn't you think it was a great weekend?
+comm2_1145	Do you enjoy talking to your teacher?
+comm2_1146	When I call, would you prefer I call your home or cell phone?
+comm2_1147	When is the exam?
+comm2_1148	How much does that cost?
+comm2_1149	Can you help me find it?
+comm2_1150	Do you know where my new shirt is?
+comm2_1151	I will call you back later after I eat dinner.
+comm2_1152	What do I do if I don't have my outline ready by then?
+comm2_1153	I bought a new tire.
+comm2_1154	What level is your character?
+comm2_1155	I always do it that way; it turns out better than the way it's written.
+comm2_1156	I like your top.
+comm2_1157	I love a sale!
+comm2_1158	Would it be possible to get a raincheck on this item?
+comm2_1159	I would like a bagel, please.
+comm2_1160	Things were so much easier when I was still living at home.
+comm2_1161	Dad you are the best father in the world.
+comm2_1162	I saw you talking to your friend over there.
+comm2_1163	Is it okay if I come home in August instead?
+comm2_1164	Please do not take and wear my clothes anymore.
+comm2_1165	Are you coming to the reunion?
+comm2_1166	What are your holiday plans?
+comm2_1167	What was your favorite memory from when we were kids?
+comm2_1168	Do the shoes fit?
+comm2_1169	I would like a pound of Polish Ham sliced thin please.
+comm2_1170	You are going to the store in your slippers?
+comm2_1171	Your car smells like Pine Sol!
+comm2_1172	How much longer until you retire?
+comm2_1173	What's up?
+comm2_1174	I forgot to do my homework.
+comm2_1175	I have looked everywhere and can't find a size smaller than a 6.
+comm2_1176	I don't know why you favor my sister over me.
+comm2_1177	It is a beautiful day.
+comm2_1178	Let's go to the movies next weekend.
+comm2_1179	Would you like to wear something else?
+comm2_1180	Are you working tomorrow?
+comm2_1181	Why don't you take them to the laundry room like Mom told you to?
+comm2_1182	How are things going with you over there?
+comm2_1183	Do you mind if I start talking to your friend?
+comm2_1184	I am looking for End User Services.
+comm2_1185	How was your trip?
+comm2_1186	Do you have any non dairy creamer?
+comm2_1187	I need you to take the trash out.
+comm2_1188	What did you think of it?
+comm2_1189	What's for dinner?
+comm2_1190	I do not understand.
+comm2_1191	Have you finished the American literature paper yet?
+comm2_1192	Will you share that candy with me?
+comm2_1193	Can I go to his lake house this weekend if his parents are there?
+comm2_1194	Hey this foundation works great.
+comm2_1195	I got a friend code for your Wii.
+comm2_1196	I'd like a hot dog and fries.
+comm2_1197	I am sorry that my paper is late.
+comm2_1198	Was there always such a policy?
+comm2_1199	Do you like Mexican food?
+comm2_1200	How are you doing today?
+comm2_1201	Do you know how to get to the airport?
+comm2_1202	Will you help me purchase a newer car?
+comm2_1203	Did you watch TV last night?
+comm2_1204	I have heard good things about your Bachelor's program.
+comm2_1205	Do you know what the subtotal is?
+comm2_1206	I do not understand the assignment.
+comm2_1207	You better do my laundry today.
+comm2_1208	I am going to come visit around Halloween, so make sure your costume is ready.
+comm2_1209	Do you have anything with mushrooms on it?
+comm2_1210	I can take you to your hair appointment.
+comm2_1211	What's Duke into lately?
+comm2_1212	My budget is about three hundred dollars.
+comm2_1213	Let's go ride bikes.
+comm2_1214	Let's go get something to eat.
+comm2_1215	Will there be extra credit available?
+comm2_1216	Do you know how much I love you, mom?
+comm2_1217	Nice to meet you.
+comm2_1218	What time are you going to be home?
+comm2_1219	Do you think there's much truth in all these rags?
+comm2_1220	You are a waste of my time.
+comm2_1221	The employee bowling party will be at 7 p.m. tonight, I hope you can make it!
+comm2_1222	I love you a lot.
+comm2_1223	I can't work out tomorrow.
+comm2_1224	I'm sorry but I'm not interested.
+comm2_1225	The party is on Friday.
+comm2_1226	I'll take this one.
+comm2_1227	How much is it?
+comm2_1228	Do you think it's better to use Excel or PowerPoint?
+comm2_1229	I would like a large soda.
+comm2_1230	Thanks for the birthday card!
+comm2_1231	I've heard that spinach is good for your eyesight.
+comm2_1232	I would like a hamburger without mustard.
+comm2_1233	I hooked up with this super hot chick at the bar last night.
+comm2_1234	Do you want to meet at 1pm?
+comm2_1235	How has work been going?
+comm2_1236	The laundry is done and your socks are in the drawer.
+comm2_1237	You should choose the restaurant to go to tonight.
+comm2_1238	That new joke going around is so ridiculous.
+comm2_1239	My DSL modem stopped working.
+comm2_1240	Could you tell me how much this is?
+comm2_1241	I can't believe it took so long for them to find the registrations.
+comm2_1242	I got an A in all my classes this semester.
+comm2_1243	Are you still doing computer graphics?
+comm2_1244	How was your day?
+comm2_1245	It's nice talking to you.
+comm2_1246	Do we have any homework?
+comm2_1247	Can I go to my friend's house?
+comm2_1248	If I did give you money, what would you do with it?
+comm2_1249	You are going to the store in your slippers.
+comm2_1250	I'm going to the movie theater with my friends.
+comm2_1251	I believe you are wrong miss.
+comm2_1252	How was the church service today?
+comm2_1253	Did Mom pick up milk?
+comm2_1254	Didn't we have a wonderful time at the show last week?
+comm2_1255	I love all of the food here.
+comm2_1256	Let's play a game.
+comm2_1257	I'm so mad at my idiot of a husband, I really hate him today.
+comm2_1258	He is so funny and cute.
+comm2_1259	When can we expect to get the grades for our papers?
+comm2_1260	Are you going to mow the lawn today?
+comm2_1261	Oh, they gave you different credit card readers.
+comm2_1262	Didn't you look before you stepped into the street?
+comm2_1263	I found this random old picture online with the same last name as you, any relation?
+comm2_1264	I can't seem to find my green sneakers.
+comm2_1265	How is your food storage going?
+comm2_1266	Your hair looks nice.
+comm2_1267	Would you please leave me alone?
+comm2_1268	Well, that's good that you'll be here for a few weeks then.
+comm2_1269	Why are you an alcoholic?
+comm2_1270	Happy mother's day, hope you are having a good day!
+comm2_1271	You have beautiful eyes.
+comm2_1272	When are you going to barbeque?
+comm2_1273	Are you following that bread recipe exactly?
+comm2_1274	The nearest grocery store is on the corner of 7th avenue and Eagle street.
+comm2_1275	Would you like to go out for coffee?
+comm2_1276	Have you ever found yourself talking to a stranger?
+comm2_1277	I would like to buy these items.
+comm2_1278	Are final grades available after class today?
+comm2_1279	How have you been doing?
+comm2_1280	Do you have the time?
+comm2_1281	Can you go get me a soda out of the fridge?
+comm2_1282	Do you feel smarter after talking to your father?
+comm2_1283	Would you please read that back to me?
+comm2_1284	Would you like to come for a visit?
+comm2_1285	May I look at the red dress?
+comm2_1286	What pleasant weather we're having.
+comm2_1287	Do you have the time?
+comm2_1288	I really enjoy talking to my brother and my cousin.
+comm2_1289	Could you please help me move this box?
+comm2_1290	Will you give me a ride in your car?
+comm2_1291	Let's go shopping when I am home.
+comm2_1292	The oven should be set to 450 degrees to properly cook the french fries.
+comm2_1293	Mom wanted me to tell you to take the dogs outside.
+comm2_1294	We should go camping this summer.
+comm2_1295	Did you know that you can get that item much cheaper at another store?
+comm2_1296	Dad, thanks for letting me borrow the car.
+comm2_1297	It is so nice to see you again.
+comm2_1298	How are things with your boyfriend?
+comm2_1299	At the moment I am busy talking to an acquaintance.
+comm2_1300	Are there any more in stock?
+comm2_1301	Could you proofread my paper, please?
+comm2_1302	I want a medium pizza please.
+comm2_1303	You know that we both have the tendency to play the martyr on occasion.
+comm2_1304	I would like a footlong BMT sandwich on herbs and cheese bread.
+comm2_1305	How much did the Tempo cost?
+comm2_1306	Do you think I deserved it?
+comm2_1307	You told me we were going to meet for dinner at Banana Johnson's restaurant.
+comm2_1308	When are you leaving?
+comm2_1309	I love you momma.
+comm2_1310	Did you win your baseball game?
+comm2_1311	Do you still offer the Fancy Pants Mac & Cheese?
+comm2_1312	Would you mind if I ran a load of laundry?
+comm2_1313	I'll have two bags of chips with that.
+comm2_1314	I wonder what time it is.
+comm2_1315	How are your kids doing?
+comm2_1316	How was your day?
+comm2_1317	Go down to the next corner, turn left, and then go three blocks and look for the blue building.
+comm2_1318	Would you be able to take my order please?
+comm2_1319	I am a vegetarian.
+comm2_1320	The weather is warmer than usual for this time of year.
+comm2_1321	Why are you so damn rude to me?
+comm2_1322	I have done a lot of reading in the past few years.
+comm2_1323	He has four teeth now?
+comm2_1324	Do you want to hang out today?
+comm2_1325	I'm completely comfortable with homosexual marriage.
+comm2_1326	I'm looking for a present for my dad.
+comm2_1327	Maybe we can do your dollar movie idea.
+comm2_1328	Did you see the game last night?
+comm2_1329	I'll be at your house around 5:30.
+comm2_1330	What are you going to do for the project?
+comm2_1331	I can't believe you did that.
+comm2_1332	May I have some ketchup?
+comm2_1333	May I help you with something?
+comm2_1334	It's been a long time since we've talked.
+comm2_1335	Would you like to join me for happy hour tonight?
+comm2_1336	How old is she?
+comm2_1337	I want a hamburger.
+comm2_1338	I love you, mom.
+comm2_1339	Are you going to find out if she said that?
+comm2_1340	I'm really hungry.
+comm2_1341	You look like you're having so much fun.
+comm2_1342	May you please give me directions to the museum?
+comm2_1343	Thank you for all of your help.
+comm2_1344	Are you allergic to dogs?
+comm2_1345	Should I quit my job or keep on doing it?
+comm2_1346	Would you measure me so I can prove my point?
+comm2_1347	Happy Mother's day!
+comm2_1348	Can you get me clearance for one of the bigger hospitals in Amarillo?
+comm2_1349	I'll tell mom on you if you don't share the video games with me.
+comm2_1350	Do you happen to know what time it is?
+comm2_1351	You already fed the fish.
+comm2_1352	Thank you for your assistance.
+comm2_1353	Big Five is having a sale on hiking boots.
+comm2_1354	What will be on the test next week?
+comm2_1355	That cat is the most adorable thing I have ever seen.
+comm2_1356	Did you take your shower yet?
+comm2_1357	Is it on the second floor?
+comm2_1358	Can you move, so I can sit down?
+comm2_1359	I would like to make a deposit.
+comm2_1360	I am going to mom's at lunch for Mother's Day.
+comm2_1361	I'm finding it difficult to get my clinicals done in this small hospital.
+comm2_1362	Hi. Do I have to pay to get a cup of water or is it free?
+comm2_1363	Did you do my laundry?
+comm2_1364	Excuse me, do you have this in a size 9?
+comm2_1365	Why did I get that question wrong?
+comm2_1366	I'm sorry I'm running a little late, I'll be there in about five minutes.
+comm2_1367	How much does the American cheese cost?
+comm2_1368	I got a dog.
+comm2_1369	I like the way you are teaching this class.
+comm2_1370	Did you fart?
+comm2_1371	Hi, I'm Jessica, welcome to our fundraiser!
+comm2_1372	I would like a burger combo.
+comm2_1373	Did you want anything?
+comm2_1374	Do you have this cabinet in a different stain?
+comm2_1375	I miss you, daddy.
+comm2_1376	I don't see my test results.
+comm2_1377	How do you suppose we do that?
+comm2_1378	Did you read the newspaper today?
+comm2_1379	What are you doing for Mom for Valentine's Day?
+comm2_1380	I got good grades in school this semester.
+comm2_1381	Is there an AT&T store around here?
+comm2_1382	Can I help you do anything to get your house ready for your wedding?
+comm2_1383	What are you reading now?
+comm2_1384	Stop hitting me with that.
+comm2_1385	You jumped into the picture and ruined it.
+comm2_1386	I just want the cheapest cell phone and no accessories.
+comm2_1387	I am looking for a housewarming gift.
+comm2_1388	We would like to take you to dinner for Mother's Day.
+comm2_1389	I haven't thought about it from that perspective.
+comm2_1390	I need to get a Cashier's Check.
+comm2_1391	Do you take the medicines daily??
+comm2_1392	Do you need any help with your homework?
+comm2_1393	I saw you got your new tattoo finished, looks great!
+comm2_1394	What did you think of my new boyfriend?
+comm2_1395	I don't know when I'm going to visit next.
+comm2_1396	I bought a new bathing suit at Kohl's.
+comm2_1397	What's the best price you can do for me on this new car?
+comm2_1398	I love you, mom.
+comm2_1399	I would like to withdrawal all my money.
+comm2_1400	Do you think that was a wise decision?
+comm2_1401	I hadn't talked to you in a while.
+comm2_1402	Do you know if the weather is supposed to be this nice tomorrow?
+comm2_1403	I think nerds are pretty cool people to hang out with.
+comm2_1404	No, seriously! Why does this catsup taste like dog?
+comm2_1405	That shirt suits you.
+comm2_1406	I'm looking for the $89 Panasonic Blu-ray player.
+comm2_1407	I miss the fact you were not there when I was growing up.
+comm2_1408	Will I have any problem climbing hills on a single-speed bike?
+comm2_1409	Have you saved enough money to go back to making art?
+comm2_1410	You're the most caring mother I have ever seen.
+comm2_1411	Would you like me to step aside to count all of this change while another customer is helped?
+comm2_1412	No, thank you.
+comm2_1413	Do you like talking to your sister more than your cousin?
+comm2_1414	Have you ever seen how they tend the grave sites in Germany?
+comm2_1415	Can you tell me which way Broadway is?
+comm2_1416	Hey sister, I think you should take it easy on doing so much work while you're pregnant.
+comm2_1417	What have you been up to lately?
+comm2_1418	How is work going?
+comm2_1419	You really should come visit more often.
+comm2_1420	I saw that movie yesterday.
+comm2_1421	I'm looking to upgrade my cell phone.
+comm2_1422	Mrs. McCarthy, here is last night's homework.
+comm2_1423	I'll have a quad venti 3-pump chocolate no-whip mocha, please.
+comm2_1424	I am really excited about getting this award.
+comm2_1425	I am going to go to the movies tomorrow night.
+comm2_1426	Do you think you could fix it for me?
+comm2_1427	I love that color in your hair.
+comm2_1428	May I please get a receipt for that?
+comm2_1429	I have rented the car and you can't drive it.
+comm2_1430	Give me a slice of Pizza.
+comm2_1431	When are you leaving for Turkey?
+comm2_1432	Did you borrow my shoes?
+comm2_1433	I don't understand this assignment.
+comm2_1434	I need to deposit this check without a deposit slip.
+comm2_1435	Do you have twenty dollar bills?
+comm2_1436	What's a good way to practice and improve?
+comm2_1437	The volunteer check-in table will have more information.
+comm2_1438	Do you sell strawberry shakes here?
+comm2_1439	Lovely weather out there.
+comm2_1440	Hi, I need to sign up for a new account.
+comm2_1441	Yes I did it.
+comm2_1442	It's been a busy couple of weeks.
+comm2_1443	Are you going to the Farmer's Market?
+comm2_1444	When are we going to go shopping?
+comm2_1445	Adam is cruising quite a bit.
+comm2_1446	How was your week?
+comm2_1447	I miss you a lot.
+comm2_1448	I'm looking for a shirt.
+comm2_1449	I moved to California.
+comm2_1450	Work was a pain today?
+comm2_1451	What kind of work does your new position entail?
+comm2_1452	What recommendations would you give for how to effectively engage an audience?
+comm2_1453	Can I use both of these coupons?
+comm2_1454	I am going to watch television tonight.
+comm2_1455	I like that 3D movie a lot.
+comm2_1456	Do you have any specials today?
+comm2_1457	You do so much for all of us.
+comm2_1458	Thank you for your help with the worksheets, I'll turn them in Monday.
+comm2_1459	Long time no see.
+comm2_1460	I believe that I can answer this question.
+comm2_1461	Can I catch a ride with you up to the store?
+comm2_1462	Am I crazy for feeling this way?
+comm2_1463	Would you want to go to the movies with me tomorrow night too?
+comm2_1464	What colors does this car come in?
+comm2_1465	Would you come fight the boys across the street?
+comm2_1466	Thank you for allowing me to borrow your car to go to the store.
+comm2_1467	May I please go to the restroom?
+comm2_1468	Go get me the wheelbarrow.
+comm2_1469	What are your plans for future employment?
+comm2_1470	Would you mind if I asked you to be my best man?
+comm2_1471	Can you help me move into my new apartment?
+comm2_1472	How long does the paper need to be to receive full credit?
+comm2_1473	Where did you get it from?
+comm2_1474	I was talking to a salesperson and he was very aggressive.
+comm2_1475	Did you like that movie that came out last weekend?
+comm2_1476	I think pride keeps him from admitting his fear.
+comm2_1477	I'm very concerned about the extreme weather we're having in the country.
+comm2_1478	Are you working tomorrow?
+comm2_1479	Can I get extra ketchup with my order?
+comm2_1480	How is school going for you?
+comm2_1481	Where do you work?
+comm2_1482	Did you realize that most of the things we consume come from China?
+comm2_1483	Why didn't we think of that sooner?
+comm2_1484	Do you want to meet for dinner?
+comm2_1485	Mind if I ask you a question?
+comm2_1486	I will not clean up your room for you.
+comm2_1487	Why do you communicate to mother in such a rough tone of voice?
+comm2_1488	I asked my father if he would like to go to breakfast with me.
+comm2_1489	I bought you some candy.
+comm2_1490	We're out of beer.
+comm2_1491	If I have an account at this bank, will you charge me for the service?
+comm2_1492	What would you recommend?
+comm2_1493	You make great German potato salad, please bring it to the wedding.
+comm2_1494	I am very proud of how well you are doing right now.
+comm2_1495	I like your necklace.
+comm2_1496	I don't know much about economics.
+comm2_1497	I hope you have a nice day.
+comm2_1498	I'm a little hungry.
+comm2_1499	Do you want to go with me to get some coffee?
+comm2_1500	I don't think the author really intended for his work to be used as political propaganda.
+comm2_1501	What?  You really want your $20???
+comm2_1502	I have to work this afternoon after school.
+comm2_1503	Dad, can I borrow the car?
+comm2_1504	I forgot to buy the groceries.
+comm2_1505	When are we going to present in class?
+comm2_1506	Dad! I've earned money from working from home.

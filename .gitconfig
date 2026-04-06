@@ -1,0 +1,6 @@
+[filter "nbstripout"]
+	clean = nbstripout --keep-count
+	smudge = cat
+	required = true
+[diff "ipynb"]
+	textconv = nbstripout --keep-count -t

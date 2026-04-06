@@ -1,0 +1,17 @@
+# License
+
+CC-By Attribution 4.0 International
+
+```
+@inproceedings{vertanen_noisy,
+ author         = {Keith Vertanen and Per Ola Kristensson},
+ title          = {A Dataset of Noisy Typing on QWERTY Keyboards},
+ booktitle      = {Companion Proceedings of the 28th International Conference on Intelligent User Interfaces},
+ year           = {2023},
+ pages          = {251--254},
+ location       = {Sydney, NSW, Australia},
+ publisher      = {ACM},
+ doi            = {10.1145/3581754.3584174},
+ series         = {IUI '23 Companion},
+}
+```

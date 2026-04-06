@@ -1,0 +1,13 @@
+# License
+
+CC-By Attribution 4.0 International
+
+```
+@inproceedings{vertanen_aacdialogue,
+  author       = {Keith Vertanen},
+  title        = {Towards Improving Predictive AAC using Crowdsourced Dialogues and Partner Context},
+  booktitle    = {ASSETS '17: Proceedings of the ACM SIGACCESS Conference on Computers and Accessibility (poster)},
+  year         = {2017},
+  pages        = {347--348},
+}
+```

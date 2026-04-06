@@ -1,0 +1,4338 @@
+{
+  "a": {
+    "aa": 1,
+    "ac": 1,
+    "an": 1,
+    "ap": 1,
+    "is": 1,
+    "s": 10,
+    "sa": 2,
+    "t": 1
+  },
+  "able": {
+    "abele": 1
+  },
+  "about": {
+    "abiut": 1,
+    "abour": 1,
+    "abouur": 1,
+    "abvout": 1,
+    "anour": 1,
+    "aout": 1,
+    "avout": 1,
+    "baout": 1,
+    "bourt": 1,
+    "savout": 1
+  },
+  "absolutely": {
+    "abosolutely": 2,
+    "absoltely": 1,
+    "absolutelky": 1,
+    "absolutly": 1
+  },
+  "access": {
+    "acess": 1
+  },
+  "accessible": {
+    "accesssible": 1
+  },
+  "accordingly": {
+    "accordimglu": 1,
+    "avcordinglu": 1,
+    "avvordingly": 1
+  },
+  "account": {
+    "acccount": 1
+  },
+  "acid": {
+    "ac\u02c6d": 1
+  },
+  "addicted": {
+    "adddicted": 1
+  },
+  "adding": {
+    "addig": 1,
+    "ddding": 1
+  },
+  "adjust": {
+    "adjsust": 1
+  },
+  "adjustable": {
+    "adjustab;e": 1
+  },
+  "adjusted": {
+    "adjuste": 1
+  },
+  "affect": {
+    "affects": 1
+  },
+  "after": {
+    "aftr": 1
+  },
+  "afternoon": {
+    "afternnon": 1,
+    "ageternoon": 1
+  },
+  "afterwards": {
+    "afcterwards": 1,
+    "afrterwards": 1,
+    "afterwoords": 1
+  },
+  "again": {
+    "ahain": 1,
+    "hain": 1
+  },
+  "ago": {
+    "sago": 1
+  },
+  "agree": {
+    "ageee": 1,
+    "aggree": 1,
+    "sgree": 1
+  },
+  "agreed": {
+    "afrees": 1,
+    "agered": 1,
+    "agtreed": 1
+  },
+  "airport": {
+    "irport": 1
+  },
+  "albuterol": {
+    "allbuterol": 1
+  },
+  "all": {
+    "a;;": 1,
+    "a;l": 1,
+    "al": 1
+  },
+  "allotted": {
+    "alloted": 1
+  },
+  "allowances": {
+    "alowances": 1
+  },
+  "almost": {
+    "a;oost": 1,
+    "almosr": 1,
+    "almosst": 1,
+    "almsot": 1,
+    "amliost": 1
+  },
+  "alone": {
+    "alome": 1,
+    "alonce": 1,
+    "aloneh": 1,
+    "alonge": 1
+  },
+  "alterations": {
+    "alternation": 1
+  },
+  "alternative": {
+    "alterntive": 1
+  },
+  "am": {
+    "a": 4,
+    "amd": 2,
+    "amt": 1,
+    "ia": 1,
+    "ian": 1,
+    "im": 1,
+    "oa": 1,
+    "pa": 1
+  },
+  "amazing": {
+    "amazomg": 1,
+    "amazzing": 2
+  },
+  "amount": {
+    "amoiunt": 1
+  },
+  "amoxicillin": {
+    "amoxilcillin": 1
+  },
+  "an": {
+    "am": 1,
+    "and": 2,
+    "samn": 1
+  },
+  "and": {
+    "a": 2,
+    "abd": 1,
+    "ad": 2,
+    "adn": 4,
+    "adnd": 1,
+    "ajd": 1,
+    "an": 1,
+    "andi": 1,
+    "anf": 4,
+    "anfd": 2,
+    "ans": 1,
+    "nd": 1,
+    "snd": 1
+  },
+  "animals": {
+    "animalss": 1
+  },
+  "another": {
+    "snother": 1
+  },
+  "answer": {
+    "abswer": 1,
+    "anser": 2,
+    "ansewer": 1,
+    "asnsewer": 1
+  },
+  "antibiotic": {
+    "anbibiotic": 1
+  },
+  "antibiotics": {
+    "aantibiotics": 1
+  },
+  "anxious": {
+    "naxious": 1
+  },
+  "any": {
+    "an": 1,
+    "ant": 2,
+    "anu": 1,
+    "nay": 2
+  },
+  "anyone": {
+    "anuone": 1,
+    "anupne": 1,
+    "anyomnae": 1
+  },
+  "anything": {
+    "amtthing": 1,
+    "amuthing": 1,
+    "anthing": 1,
+    "anuthing": 1,
+    "anuything": 1,
+    "anytging": 1,
+    "anythig": 1,
+    "anythign": 2,
+    "anythind": 1,
+    "anytibng": 1,
+    "anyting": 1,
+    "anyyhing": 1,
+    "enything": 1
+  },
+  "anyway": {
+    "snyway": 1
+  },
+  "apparently": {
+    "aparently": 1
+  },
+  "are": {
+    "ae": 1,
+    "aee": 3,
+    "aer": 1,
+    "aew": 3,
+    "area": 1,
+    "arr": 1,
+    "arre": 1,
+    "arte": 1,
+    "ate": 4,
+    "ater": 1,
+    "atr": 1,
+    "re": 2,
+    "sre": 1,
+    "tare": 1
+  },
+  "aren't": {
+    "arent": 1
+  },
+  "around": {
+    "arouns": 1,
+    "arpund": 1
+  },
+  "as": {
+    "a": 2
+  },
+  "asking": {
+    "askinf": 1,
+    "ssling": 1
+  },
+  "asleep": {
+    "alseep": 1,
+    "asleeo": 1
+  },
+  "at": {
+    "a": 1,
+    "ar": 1,
+    "att": 1,
+    "aty": 1,
+    "in": 1,
+    "t": 1,
+    "zg": 1
+  },
+  "attend": {
+    "attemd": 1,
+    "atten": 1,
+    "attenf": 1
+  },
+  "ava": {
+    "aba": 1,
+    "eve": 1
+  },
+  "available": {
+    "abailable": 1,
+    "availanle": 2,
+    "availlable": 1,
+    "avaliable": 3
+  },
+  "baby": {
+    "babu": 1,
+    "bnaby": 1
+  },
+  "back": {
+    "bacj": 2,
+    "backk": 1,
+    "backs": 1,
+    "bacolk": 1,
+    "bavk": 5,
+    "baxk": 1,
+    "bback": 1,
+    "bck": 1,
+    "beak": 1,
+    "bnadk": 1,
+    "nack": 2,
+    "nacl": 1,
+    "pback": 1,
+    "vack": 1,
+    "vacl": 1
+  },
+  "baclofen": {
+    "baclophen": 1
+  },
+  "bad": {
+    "bada": 1
+  },
+  "ball": {
+    "all": 1
+  },
+  "band": {
+    "bank": 1
+  },
+  "bank": {
+    "bamk": 1,
+    "ban": 1,
+    "bnank": 1,
+    "nank": 1,
+    "vank": 1
+  },
+  "barbiturate": {
+    "baarbiturate": 1,
+    "bsrbitureate": 1
+  },
+  "barbiturates": {
+    "brbiturates": 1
+  },
+  "baseball": {
+    "basebqall": 1,
+    "basebsall": 1
+  },
+  "bathroom": {
+    "bathrroom": 1
+  },
+  "be": {
+    "b": 3,
+    "bed": 1,
+    "bee": 1,
+    "bo": 1,
+    "br": 4,
+    "bw": 1,
+    "ne": 4,
+    "pbe": 1,
+    "tbe": 1,
+    "ve": 2
+  },
+  "because": {
+    "brcause": 1
+  },
+  "becky": {
+    "beckety": 1,
+    "becku": 1,
+    "beclky": 1,
+    "cecky": 1
+  },
+  "bee": {
+    "bre": 1
+  },
+  "been": {
+    "bee": 1,
+    "bneen": 1,
+    "brrn": 1,
+    "neen": 1,
+    "tbeen": 1
+  },
+  "before": {
+    "befire": 2,
+    "befor": 1,
+    "befote": 1,
+    "beore": 1,
+    "fbefor": 1
+  },
+  "being": {
+    "eing": 1,
+    "neing": 1,
+    "ubeing": 1
+  },
+  "bending": {
+    "bening": 1
+  },
+  "berkeley": {
+    "berkely": 1
+  },
+  "better": {
+    "beetter": 1,
+    "beter": 1,
+    "betetr": 1,
+    "brtter": 2,
+    "nrtter": 1,
+    "vbetter": 1,
+    "vetter": 3
+  },
+  "big": {
+    "bi": 1,
+    "nig": 1
+  },
+  "billed": {
+    "billled": 1
+  },
+  "bills": {
+    "bils": 1
+  },
+  "biomedical": {
+    "buimedical": 1
+  },
+  "bit": {
+    "big": 1
+  },
+  "blanket": {
+    "blanker": 1
+  },
+  "blankets": {
+    "blankete": 1
+  },
+  "boost": {
+    "boosy": 1
+  },
+  "botox": {
+    "box": 1
+  },
+  "bottom": {
+    "botto": 1
+  },
+  "brand": {
+    "branc": 1
+  },
+  "brave": {
+    "braave": 1
+  },
+  "breathe": {
+    "beathe": 1,
+    "breath": 1,
+    "breth": 1
+  },
+  "breathing": {
+    "breating": 1,
+    "bresthing": 1
+  },
+  "brightened": {
+    "brightene": 1
+  },
+  "brindle": {
+    "brinfle": 1,
+    "brinlde": 1
+  },
+  "bring": {
+    "brimg": 1,
+    "vrin": 2
+  },
+  "bringing": {
+    "bronging": 1
+  },
+  "britain": {
+    "britian": 1
+  },
+  "british": {
+    "britih": 1,
+    "britsh": 1
+  },
+  "brooklyn": {
+    "brooklkyn": 1
+  },
+  "brought": {
+    "bnrought": 1
+  },
+  "bucks": {
+    "bycks": 1
+  },
+  "bud": {
+    "bufd": 1
+  },
+  "buds": {
+    "budd": 1
+  },
+  "business": {
+    "bisiness": 1,
+    "busoness": 1
+  },
+  "but": {
+    "bot": 1,
+    "vut": 1
+  },
+  "button": {
+    "buttom": 1
+  },
+  "by": {
+    "buy": 2,
+    "mu": 1
+  },
+  "cable": {
+    "cablew": 1
+  },
+  "cake": {
+    "ecake": 1
+  },
+  "calendar": {
+    "calender": 1
+  },
+  "call": {
+    "ca;;": 1,
+    "cal": 4,
+    "callyy": 1,
+    "can": 2,
+    "canll": 1,
+    "clal": 1,
+    "csll": 1,
+    "vall": 3,
+    "vsll": 1
+  },
+  "called": {
+    "calles": 1,
+    "callsed": 1
+  },
+  "came": {
+    "ame": 1
+  },
+  "can": {
+    "an": 2,
+    "ca": 2,
+    "cab": 2,
+    "cam": 2,
+    "camn": 1,
+    "cana": 1,
+    "cann": 1,
+    "cas": 1,
+    "casn": 1,
+    "cn": 2,
+    "cna": 5,
+    "cnad": 1,
+    "csn": 2,
+    "gsn": 1,
+    "van": 6,
+    "vcamn": 1,
+    "vcan": 2,
+    "vn": 1,
+    "xam": 1,
+    "xan": 1
+  },
+  "can't": {
+    "ant": 1,
+    "canr": 1,
+    "cant": 32
+  },
+  "canvas": {
+    "caanvas": 1
+  },
+  "capacity": {
+    "caopacity": 1,
+    "capaciry": 1,
+    "capasity": 1,
+    "tcapacity": 1,
+    "vapavity": 1
+  },
+  "cardinal": {
+    "crdinal": 1
+  },
+  "care": {
+    "acre": 1,
+    "car": 1,
+    "vare": 1,
+    "vcare": 1
+  },
+  "carry": {
+    "csrry": 1
+  },
+  "catastrophe": {
+    "catastrophy": 1
+  },
+  "catch": {
+    "catach": 1,
+    "cathc": 2,
+    "gatch": 1,
+    "vatvh": 1
+  },
+  "cautious": {
+    "cautioius": 1
+  },
+  "certainly": {
+    "certainlly": 1
+  },
+  "chair": {
+    "chaiur": 1
+  },
+  "changed": {
+    "cgabged": 1
+  },
+  "changing": {
+    "changin": 1
+  },
+  "charge": {
+    "chage": 1,
+    "chsrge": 1,
+    "vharge": 1
+  },
+  "charged": {
+    "charge": 1
+  },
+  "check": {
+    "checkk": 1
+  },
+  "checking": {
+    "checkunf": 1,
+    "chenking": 1,
+    "chrvking": 1,
+    "vhevking": 1
+  },
+  "children": {
+    "chuldren": 1
+  },
+  "childrens": {
+    "childresn": 1
+  },
+  "chimney": {
+    "chiney": 1
+  },
+  "chocolate": {
+    "chacolate": 1,
+    "chockolate": 1,
+    "chocloate": 1
+  },
+  "chris": {
+    "cheos": 1,
+    "chirs": 1,
+    "chros": 1,
+    "cjris": 1
+  },
+  "churning": {
+    "churing": 1,
+    "cjurning": 1
+  },
+  "citizenship": {
+    "citizenshp": 1
+  },
+  "city": {
+    "cirty": 2
+  },
+  "claims": {
+    "calaims": 1
+  },
+  "clara": {
+    "lara": 1
+  },
+  "class": {
+    "calss": 1,
+    "cklass": 1,
+    "claddss": 1
+  },
+  "classes": {
+    "clases": 1
+  },
+  "clean": {
+    "cleam": 1
+  },
+  "cleaned": {
+    "cleanned": 1
+  },
+  "cleared": {
+    "ckeated": 1,
+    "clearted": 1,
+    "cleatrd": 1,
+    "clesared": 1
+  },
+  "close": {
+    "c;ose": 1,
+    "cloase": 1,
+    "vlose": 3
+  },
+  "closely": {
+    "c;osely": 1,
+    "cloesly": 1,
+    "closelt": 1,
+    "closelu": 1,
+    "closrly": 1,
+    "clsoely": 1,
+    "lclosely": 1,
+    "lcosely": 1,
+    "losely": 1
+  },
+  "clueless": {
+    "cluelss": 1
+  },
+  "cold": {
+    "cild": 1,
+    "cld": 1,
+    "code": 1,
+    "coldy": 1,
+    "cpld": 1,
+    "fold": 1
+  },
+  "colonial": {
+    "colonia;": 1
+  },
+  "combination": {
+    "ombination": 1
+  },
+  "come": {
+    "ome": 1
+  },
+  "comfortable": {
+    "comfrotable": 1
+  },
+  "coming": {
+    "comig": 1,
+    "cominng": 1
+  },
+  "commission": {
+    "commision": 1
+  },
+  "communicate": {
+    "commuicate": 2
+  },
+  "completely": {
+    "completly": 1
+  },
+  "compress": {
+    "complress": 1
+  },
+  "concentrated": {
+    "oncentrated": 1
+  },
+  "concern": {
+    "cincern": 1,
+    "cojcern": 1,
+    "convern": 1,
+    "cpncern": 1
+  },
+  "concerns": {
+    "concernd": 1,
+    "concernds": 1,
+    "concrens": 1,
+    "conerns": 1,
+    "conserns": 1
+  },
+  "conflicts": {
+    "conflict": 2,
+    "vonflivts": 1
+  },
+  "confused": {
+    "confuse": 1
+  },
+  "confusing": {
+    "confusig": 1
+  },
+  "connected": {
+    "connecyed": 1,
+    "cvonected": 1,
+    "vonnecred": 1,
+    "vonnected": 1
+  },
+  "considers": {
+    "comsiders": 1
+  },
+  "consistent": {
+    "conistent": 1,
+    "consiretent": 1,
+    "consistant": 2,
+    "constistent": 1
+  },
+  "converted": {
+    "conversted": 1
+  },
+  "coordination": {
+    "coordinaation": 1,
+    "coorination": 1
+  },
+  "copy": {
+    "cipy": 1,
+    "copty": 1,
+    "copu": 1,
+    "cpy": 1,
+    "xopt": 1
+  },
+  "corralled": {
+    "coralled": 1
+  },
+  "cortland": {
+    "cortlandt": 1
+  },
+  "cost": {
+    "cosrt": 1,
+    "costy": 1,
+    "vost": 1
+  },
+  "cough": {
+    "coigh": 1
+  },
+  "coughing": {
+    "coughi": 1,
+    "coughimg": 1
+  },
+  "could": {
+    "coild": 1,
+    "cotld": 1,
+    "cou;d": 1,
+    "coud": 1,
+    "coudl": 2,
+    "couild": 2,
+    "coul": 1,
+    "coulf": 1,
+    "culsd": 1,
+    "cuod": 1,
+    "xould": 1
+  },
+  "couldn't": {
+    "couldn;t": 1,
+    "couldnt": 4
+  },
+  "couple": {
+    "coiuple": 1,
+    "docuple": 1
+  },
+  "covers": {
+    "overs": 1
+  },
+  "cup": {
+    "bup": 1
+  },
+  "curriculum": {
+    "curriculumn": 1
+  },
+  "dangerous": {
+    "dangersou": 1
+  },
+  "dates": {
+    "dated": 1,
+    "fdartes": 1,
+    "sdates": 1
+  },
+  "day": {
+    "cday": 1,
+    "da;y": 1,
+    "dat": 1
+  },
+  "days": {
+    "dats": 1,
+    "day": 1
+  },
+  "decision": {
+    "dcision": 1,
+    "decis;ion": 1
+  },
+  "definitely": {
+    "defiitelyi": 1,
+    "definatly": 1,
+    "definetily": 1,
+    "definirely": 1,
+    "definitelky": 1
+  },
+  "degrees": {
+    "degress": 2
+  },
+  "delivered": {
+    "delibered": 1,
+    "delingered": 1,
+    "deliveresd": 2,
+    "deliverref": 1,
+    "felivered": 1
+  },
+  "democrats": {
+    "democrts": 1
+  },
+  "desk": {
+    "des": 1
+  },
+  "detail": {
+    "deyaik": 1
+  },
+  "development": {
+    "deveopment": 1
+  },
+  "diapers": {
+    "diaprrs": 1
+  },
+  "diarrhea": {
+    "diarhes": 1
+  },
+  "did": {
+    "d": 1,
+    "ddi": 1,
+    "di": 4,
+    "die": 1,
+    "dixc": 1,
+    "dod": 4,
+    "dud": 1,
+    "f9d": 1,
+    "fid": 1,
+    "id": 2,
+    "sid": 1,
+    "sis": 2
+  },
+  "didn't": {
+    "didn": 1,
+    "didn;t": 1,
+    "didnt": 13
+  },
+  "didn't'": {
+    "didnt'": 1
+  },
+  "differ": {
+    "diffwe": 1,
+    "digger": 1,
+    "idffer": 1,
+    "offer": 1
+  },
+  "difference": {
+    "diffference": 1
+  },
+  "different": {
+    "differet": 1,
+    "differnt": 1
+  },
+  "dilute": {
+    "dilte": 1
+  },
+  "dinner": {
+    "dineer": 1,
+    "dinenr": 1,
+    "dirner": 1
+  },
+  "diphtheria": {
+    "dipteria": 1
+  },
+  "direction": {
+    "didrection": 1
+  },
+  "director": {
+    "direcctor": 1
+  },
+  "disappeared": {
+    "diappeared": 1
+  },
+  "disappears": {
+    "diappears": 1
+  },
+  "disastrous": {
+    "diastrous": 1
+  },
+  "discomfort": {
+    "discofort": 1
+  },
+  "discuss": {
+    "disviss": 1,
+    "duscuss": 1
+  },
+  "disney": {
+    "disnew": 1,
+    "dosney": 1
+  },
+  "distilled": {
+    "distilledd": 1
+  },
+  "distraction": {
+    "dirstaction": 1,
+    "distraciton": 1,
+    "sistraction": 2
+  },
+  "disturbing": {
+    "distubrbing": 1
+  },
+  "do": {
+    "d": 2,
+    "di": 6,
+    "did": 1,
+    "dlpo": 1,
+    "dow": 1,
+    "doy": 1,
+    "fdo": 1,
+    "se": 1,
+    "si": 2,
+    "so": 7,
+    "to": 1
+  },
+  "doesn't": {
+    "doesnt": 14,
+    "doess'": 1
+  },
+  "dogs": {
+    "dogd": 1
+  },
+  "doing": {
+    "doi": 1,
+    "doig": 1,
+    "dooing": 2,
+    "foing": 2,
+    "tdoing": 1
+  },
+  "dollars": {
+    "dollarws": 1
+  },
+  "dolls": {
+    "colls": 1
+  },
+  "don't": {
+    "d0n'e": 1,
+    "dib't": 1,
+    "dodn't": 1,
+    "don/t": 1,
+    "don;t": 3,
+    "dont": 103,
+    "dont'": 5,
+    "dony": 1,
+    "doont": 1,
+    "dot": 3,
+    "fdont": 1,
+    "ont": 1
+  },
+  "done": {
+    "dint": 1,
+    "dkone": 1,
+    "donr": 1,
+    "fone": 1,
+    "sone": 1
+  },
+  "door": {
+    "doir": 1
+  },
+  "double": {
+    "doduble": 1
+  },
+  "doyle": {
+    "doule": 2,
+    "foyle": 1,
+    "soule": 1
+  },
+  "drift": {
+    "ddrift": 1
+  },
+  "drinking": {
+    "frinking": 1
+  },
+  "drive": {
+    "ddrive": 1
+  },
+  "driving": {
+    "drivin": 1
+  },
+  "drug": {
+    "ddrug": 1
+  },
+  "dry": {
+    "dr": 1
+  },
+  "duran": {
+    "diran": 1,
+    "durah": 1,
+    "suran": 1
+  },
+  "dust": {
+    "disr": 1,
+    "sdust": 1,
+    "syst": 1
+  },
+  "dynegy": {
+    "dyengy": 1,
+    "dynegay": 1,
+    "dynergy": 2,
+    "jnegy": 1
+  },
+  "each": {
+    "eqch": 1
+  },
+  "earlier": {
+    "earloer": 1,
+    "eatluer": 1
+  },
+  "easier": {
+    "easiser": 1,
+    "essier": 1
+  },
+  "editing": {
+    "ediiting": 1
+  },
+  "efficiently": {
+    "effeciently": 1,
+    "efficeintly": 1,
+    "efficently": 1,
+    "efficiantly": 2,
+    "effiently": 1,
+    "efgiciently": 1,
+    "essiciently": 1,
+    "fefficiently": 1
+  },
+  "eight": {
+    "weight": 1,
+    "wight": 1
+  },
+  "electric": {
+    "ekectric": 1,
+    "elecgric": 1
+  },
+  "else": {
+    "lse": 1
+  },
+  "email": {
+    "eemail": 1,
+    "emal": 1,
+    "emaul": 1
+  },
+  "emphasizing": {
+    "emphsizing": 1
+  },
+  "employment": {
+    "emploment": 1,
+    "emplotment": 1
+  },
+  "ene": {
+    "ebe": 1,
+    "here": 1,
+    "ibe": 1
+  },
+  "english": {
+    "engligh": 1
+  },
+  "enjoying": {
+    "enjoyig": 1
+  },
+  "enough": {
+    "enouigh": 1
+  },
+  "envelope": {
+    "enveloppe": 1
+  },
+  "especially": {
+    "especcialy": 1,
+    "especialy": 1
+  },
+  "estimate": {
+    "esimate": 1
+  },
+  "even": {
+    "ebem": 1,
+    "eben": 1,
+    "ebvevn": 1,
+    "enven": 1,
+    "evwn": 1,
+    "rvrn": 1
+  },
+  "evening": {
+    "vening": 1
+  },
+  "evergreen": {
+    "eergreen": 1
+  },
+  "everyone": {
+    "everywone": 1
+  },
+  "everything": {
+    "everhthing": 1,
+    "everthing": 1,
+    "everythhing": 1,
+    "everythig": 1,
+    "everythng": 1,
+    "everythubg": 1,
+    "weverything": 1
+  },
+  "exactly": {
+    "exatly": 2,
+    "excty": 1
+  },
+  "excellent": {
+    "excelent": 2
+  },
+  "exfoliation": {
+    "exfoliarion": 1
+  },
+  "expense": {
+    "espense": 1,
+    "exoense": 1,
+    "rxpense": 1
+  },
+  "expensive": {
+    "excpensibve": 1,
+    "exoensuve": 1,
+    "expebnsuve": 1,
+    "expesive": 1,
+    "expesivel": 1,
+    "exprensive": 1
+  },
+  "experiment": {
+    "eperiment": 1
+  },
+  "explain": {
+    "ecplain": 1
+  },
+  "extensively": {
+    "exensiely": 1
+  },
+  "eyeglass": {
+    "eyegalss": 1
+  },
+  "eyelashes": {
+    "eyelashed": 1
+  },
+  "facts": {
+    "fact": 1
+  },
+  "fairly": {
+    "fairlyj": 1,
+    "fairy": 1
+  },
+  "falling": {
+    "alling": 1,
+    "fallimng": 1
+  },
+  "famotidine": {
+    "faotidine": 1,
+    "femotidine": 1
+  },
+  "fantastic": {
+    "fanrastic": 1,
+    "ffantastic": 1,
+    "gantastic": 1
+  },
+  "fast": {
+    "fasr": 1
+  },
+  "fax": {
+    "fac": 2,
+    "fxa": 1,
+    "wax": 1
+  },
+  "fee": {
+    "dee": 1,
+    "fe": 1,
+    "fre": 1
+  },
+  "feel": {
+    "fell": 1,
+    "fl": 1
+  },
+  "feeling": {
+    "fdeeling": 1,
+    "feelig": 1,
+    "feelling": 1,
+    "feeloing": 1,
+    "greling": 1
+  },
+  "feels": {
+    "feelsa": 1
+  },
+  "find": {
+    "fnd": 1
+  },
+  "fine": {
+    "fiie": 1,
+    "finde": 1,
+    "fint": 1,
+    "fuce": 1,
+    "gine": 2
+  },
+  "finish": {
+    "finifh": 1
+  },
+  "finished": {
+    "fiished": 1
+  },
+  "first": {
+    "firs": 1,
+    "fitst": 1
+  },
+  "fit": {
+    "fot": 1
+  },
+  "fix": {
+    "fi": 1
+  },
+  "flight": {
+    "fllight": 1
+  },
+  "floor": {
+    "fkloor": 1
+  },
+  "floors": {
+    "floor": 1
+  },
+  "florida": {
+    "florda": 2,
+    "flordia": 1,
+    "floria": 1,
+    "floriad": 1,
+    "floriday": 1,
+    "floride": 1,
+    "flridia": 1,
+    "glorida": 1
+  },
+  "foggy": {
+    "fogg": 1
+  },
+  "follow": {
+    "foollow": 1,
+    "gollow": 1
+  },
+  "food": {
+    "fod": 1,
+    "fodd": 1,
+    "foood": 1
+  },
+  "for": {
+    "fir": 3,
+    "foe": 2,
+    "fot": 1,
+    "fpr": 3,
+    "gir": 1,
+    "gor": 2,
+    "got": 1,
+    "her": 1,
+    "r": 1,
+    "your": 1
+  },
+  "forecast": {
+    "forrecast": 1
+  },
+  "forget": {
+    "foeger": 1,
+    "fordfet": 1,
+    "forger": 1
+  },
+  "format": {
+    "formal": 1,
+    "formar": 1,
+    "formta": 1,
+    "mformat": 2,
+    "rormat": 1
+  },
+  "forsythia": {
+    "forssythia": 1
+  },
+  "forth": {
+    "forthe": 1
+  },
+  "forward": {
+    "forwad": 1
+  },
+  "foster": {
+    "forster": 1,
+    "fpsrer": 1
+  },
+  "found": {
+    "foud": 1
+  },
+  "fragile": {
+    "frafile": 1,
+    "fragil;e": 1,
+    "fraguke": 2,
+    "frahilr": 1,
+    "frigile": 1,
+    "gragine": 1
+  },
+  "freeze": {
+    "freeae": 1
+  },
+  "friday": {
+    "fridat": 1,
+    "fridauy": 1,
+    "frudat": 1,
+    "gfrifay": 1,
+    "gtiday": 1
+  },
+  "fridge": {
+    "fridg": 1
+  },
+  "from": {
+    "for": 1,
+    "form": 1,
+    "frim": 3,
+    "frrom": 1
+  },
+  "front": {
+    "font": 1,
+    "fribt": 1,
+    "frint": 1,
+    "fron": 1
+  },
+  "frustrating": {
+    "frustratong": 1
+  },
+  "games": {
+    "tames": 1
+  },
+  "garage": {
+    "garag": 1
+  },
+  "gas": {
+    "ga": 1
+  },
+  "general": {
+    "genera": 1
+  },
+  "generator": {
+    "generatpr": 1
+  },
+  "georgia": {
+    "gorgia": 1
+  },
+  "get": {
+    "fer": 1,
+    "fet": 3,
+    "fgey": 1,
+    "ger": 5,
+    "gert": 4,
+    "gete": 1,
+    "gets": 1,
+    "gety": 1,
+    "gey": 1,
+    "grey": 1,
+    "gwet": 1,
+    "het": 3,
+    "hget": 2,
+    "ser": 1,
+    "tet": 3
+  },
+  "getting": {
+    "gettng": 1
+  },
+  "gift": {
+    "gait": 1,
+    "goft": 2,
+    "gosift": 1
+  },
+  "gilmore": {
+    "glore": 1
+  },
+  "give": {
+    "gibe": 1,
+    "gibw": 1,
+    "givr": 1,
+    "guve": 2
+  },
+  "giving": {
+    "giing": 1
+  },
+  "glad": {
+    "glade": 1,
+    "hlsd": 1
+  },
+  "gliding": {
+    "glidig": 1
+  },
+  "glop": {
+    "glob": 1
+  },
+  "go": {
+    "fo": 1,
+    "goe": 1,
+    "ho": 1
+  },
+  "going": {
+    "doing": 1,
+    "foing": 3,
+    "foung": 1,
+    "ging": 1,
+    "gling": 1,
+    "goimg": 1,
+    "goin": 1,
+    "goinf": 2,
+    "goingt": 1,
+    "gong": 1,
+    "goping": 1,
+    "gpinf": 1,
+    "hgoing": 1,
+    "hoing": 1
+  },
+  "good": {
+    "cgood": 1,
+    "fgood": 1,
+    "food": 4,
+    "giid": 1,
+    "god": 2,
+    "goof": 3,
+    "goood": 1,
+    "goos": 1,
+    "gppd": 1,
+    "hfgood": 1,
+    "oo": 1,
+    "tood": 1
+  },
+  "got": {
+    "gor": 1,
+    "gpot": 1
+  },
+  "grade": {
+    "frade": 2,
+    "gerade": 1
+  },
+  "graduated": {
+    "grduated": 1
+  },
+  "great": {
+    "freat": 2,
+    "greaat": 1,
+    "greate": 1,
+    "grest": 1,
+    "gteat": 1,
+    "hg;reat": 1,
+    "sgreat": 1
+  },
+  "greatest": {
+    "greatesd": 1,
+    "greatsesrt": 1
+  },
+  "greening": {
+    "greenin": 1
+  },
+  "greg": {
+    "gerg": 1,
+    "gretg": 1,
+    "hreg": 1
+  },
+  "growling": {
+    "rowling": 1
+  },
+  "guaifenesin": {
+    "gaifenesin": 1,
+    "gauifenesin": 1,
+    "guafenisin": 1,
+    "guaifenisin": 6,
+    "guaifensin": 2,
+    "guaifensisn": 1
+  },
+  "guess": {
+    "gues": 1
+  },
+  "guys": {
+    "gius": 1,
+    "giys": 1,
+    "gurs": 1,
+    "gutys": 1
+  },
+  "had": {
+    "haad": 1,
+    "hadd": 1,
+    "hsd": 1
+  },
+  "hadn't": {
+    "hadnt": 2
+  },
+  "half": {
+    "hal": 1
+  },
+  "hallucinations": {
+    "halucinations": 1
+  },
+  "handle": {
+    "hamndle": 1,
+    "handlr": 1,
+    "jandle": 1
+  },
+  "hanging": {
+    "hangng": 1
+  },
+  "happen": {
+    "happed": 1
+  },
+  "happens": {
+    "hapens": 1,
+    "happes": 1
+  },
+  "hard": {
+    "haard": 1,
+    "hardt": 1,
+    "jhard": 1
+  },
+  "has": {
+    "ahas": 1,
+    "ash": 1,
+    "hasd": 2,
+    "hes": 1,
+    "hsd": 1,
+    "hss": 1,
+    "jas": 2,
+    "kas": 2,
+    "kasd": 1
+  },
+  "have": {
+    "ahave": 1,
+    "ahve": 1,
+    "cave": 1,
+    "fave": 1,
+    "gace": 2,
+    "gave": 1,
+    "ghave": 1,
+    "haave": 2,
+    "habe": 3,
+    "habv": 1,
+    "hace": 2,
+    "hacve": 1,
+    "hae": 4,
+    "haev": 1,
+    "hafr": 1,
+    "havr": 1,
+    "hsave": 1,
+    "hsvr": 1,
+    "hvae": 1,
+    "jabe": 1,
+    "jave": 4,
+    "javer": 1,
+    "jhabe": 1
+  },
+  "haven't": {
+    "havent": 7
+  },
+  "having": {
+    "haviing": 1
+  },
+  "he": {
+    "ho": 1,
+    "hr": 2,
+    "is": 1,
+    "je": 3,
+    "she": 1
+  },
+  "he'll": {
+    "h'll": 1
+  },
+  "head": {
+    "heae": 1,
+    "heaed": 1
+  },
+  "headache": {
+    "heache": 1
+  },
+  "heads": {
+    "deds": 1,
+    "hewds": 1
+  },
+  "hear": {
+    "heatr": 1,
+    "hera": 3,
+    "here": 2,
+    "yeaar": 1
+  },
+  "heard": {
+    "eard": 1,
+    "hears": 1,
+    "heatd": 1,
+    "herd": 2
+  },
+  "heating": {
+    "heatint": 1,
+    "hesting": 1
+  },
+  "hello": {
+    "helo": 1
+  },
+  "help": {
+    "belp": 1,
+    "hael": 1,
+    "he;": 1,
+    "heklp": 1,
+    "heko": 2,
+    "hekop": 1,
+    "hekp": 1,
+    "helo": 3,
+    "helop": 2,
+    "hrlp": 1,
+    "jelp": 3,
+    "keelp": 1
+  },
+  "helps": {
+    "helos": 1,
+    "help": 2
+  },
+  "her": {
+    "ehr": 1,
+    "ger": 2,
+    "gher": 1,
+    "here": 2,
+    "herjh": 1,
+    "jer": 2,
+    "yere": 1
+  },
+  "here": {
+    "fere": 1,
+    "gere": 1,
+    "her": 2,
+    "jere": 2,
+    "there": 3
+  },
+  "hes": {
+    "he;s": 1,
+    "hhes": 1
+  },
+  "high": {
+    "fhigh": 1,
+    "highj": 1,
+    "hugh": 1,
+    "jigh": 1
+  },
+  "him": {
+    "himm": 1,
+    "hum": 1,
+    "jhim": 1,
+    "num": 1
+  },
+  "his": {
+    "hus": 1
+  },
+  "hold": {
+    "hol": 1
+  },
+  "holiday": {
+    "hiluday": 1,
+    "holdiay": 1
+  },
+  "home": {
+    "ho": 2,
+    "vome": 1
+  },
+  "hope": {
+    "gepe": 1,
+    "gopr": 1,
+    "hioe": 1,
+    "hop": 1,
+    "hoper": 1,
+    "hopw": 1,
+    "hpe": 1,
+    "hpoe": 1,
+    "hppe": 1,
+    "jipe": 1,
+    "jope": 1,
+    "jopw": 1
+  },
+  "hopefully": {
+    "hopefilly": 1,
+    "hopefuilly": 1,
+    "hopefuly": 1,
+    "hopfully": 1
+  },
+  "hospital": {
+    "hosptial": 1
+  },
+  "hot": {
+    "ho": 1,
+    "hoy": 1,
+    "jpt": 1
+  },
+  "houston": {
+    "houdtin": 1,
+    "houstin": 2,
+    "hyoustin": 1
+  },
+  "how": {
+    "ghow": 1,
+    "hoe": 1,
+    "hoo": 1,
+    "hoow": 1,
+    "hpe": 1,
+    "jow": 2
+  },
+  "hug": {
+    "hig": 1
+  },
+  "huge": {
+    "hug": 1
+  },
+  "humidifier": {
+    "humifier": 3
+  },
+  "hurt": {
+    "hrt": 1
+  },
+  "hurts": {
+    "hurtd": 1
+  },
+  "hydrangeas": {
+    "hydrageas": 2
+  },
+  "i": {
+    "e": 1,
+    "g": 1,
+    "ia": 1,
+    "ii": 1,
+    "it": 4,
+    "jt": 1,
+    "ki": 1,
+    "o": 8,
+    "oa": 1,
+    "oi": 6,
+    "p": 1,
+    "pa": 1,
+    "si": 1,
+    "t": 1,
+    "ti": 2,
+    "u": 11,
+    "ui": 1
+  },
+  "i'd": {
+    "i'f": 1,
+    "id": 2,
+    "is": 1
+  },
+  "i'll": {
+    "i'": 1,
+    "i';;": 2,
+    "i'l;;": 1,
+    "i;'ll": 1,
+    "i;lk": 1,
+    "i;ll": 1,
+    "ill": 11,
+    "it'll": 1,
+    "ll": 1,
+    "o'll": 2,
+    "oill": 1
+  },
+  "i'm": {
+    "i": 2,
+    "i'": 10,
+    "i';m": 1,
+    "i'mlk": 1,
+    "i'n": 2,
+    "i'nm": 1,
+    "i'sm": 1,
+    "i;'i": 1,
+    "i;m": 3,
+    "im": 6,
+    "imm": 1,
+    "o'": 4,
+    "o'm": 1,
+    "oim": 1,
+    "om": 2,
+    "u'm": 1
+  },
+  "i've": {
+    "have": 2,
+    "i'ce": 1,
+    "i'ev": 1,
+    "i;ce": 2,
+    "i;ve": 1,
+    "ive": 8,
+    "o've": 2,
+    "ve": 1
+  },
+  "ice": {
+    "uce": 1
+  },
+  "idling": {
+    "iddling": 1
+  },
+  "if": {
+    "i": 1,
+    "id": 5,
+    "is": 1,
+    "of": 2,
+    "opf": 1,
+    "uf": 1
+  },
+  "illinois": {
+    "illiois": 1
+  },
+  "image": {
+    "imaage": 1
+  },
+  "immigrants": {
+    "imimigrants": 1
+  },
+  "immigration": {
+    "imigration": 1
+  },
+  "immodiums": {
+    "imodiums": 1
+  },
+  "impact": {
+    "im;pact": 1,
+    "imlpact": 1,
+    "impackt": 1,
+    "inpacty": 1,
+    "limlpact": 1
+  },
+  "in": {
+    "a": 1,
+    "gin": 1,
+    "ibe": 1,
+    "idn": 1,
+    "inm": 1,
+    "is": 1,
+    "it": 1,
+    "on": 2,
+    "one": 1,
+    "ub": 4,
+    "un": 1
+  },
+  "income": {
+    "incpme": 1,
+    "inncome": 1,
+    "insome": 1,
+    "invome": 1,
+    "invomr": 1
+  },
+  "incredible": {
+    "incrdible": 1
+  },
+  "india": {
+    "idia": 1
+  },
+  "indigenous": {
+    "indiginous": 1
+  },
+  "individual": {
+    "individul": 1
+  },
+  "indoors": {
+    "inddor": 1
+  },
+  "info": {
+    "infgo": 1,
+    "oinfo": 1
+  },
+  "installing": {
+    "iinstalling": 1
+  },
+  "instead": {
+    "instaed": 1
+  },
+  "insulation": {
+    "insultion": 1
+  },
+  "interesting": {
+    "intereting": 1,
+    "intersting": 1
+  },
+  "intermittently": {
+    "intermittemly": 1
+  },
+  "interrupted": {
+    "interruted": 1,
+    "interupted": 1
+  },
+  "interrupter": {
+    "interupter": 1
+  },
+  "into": {
+    "ito": 1
+  },
+  "intriguing": {
+    "intriguinng": 1
+  },
+  "ipad": {
+    "dpad": 1,
+    "pad": 1
+  },
+  "is": {
+    "di": 1,
+    "hs": 2,
+    "i": 1,
+    "id": 2,
+    "if": 1,
+    "in": 2,
+    "it": 2,
+    "ois": 1,
+    "os": 3,
+    "ps": 1,
+    "si": 3,
+    "ss": 1,
+    "this": 1,
+    "un": 1,
+    "us": 4,
+    "was": 2,
+    "yd": 1
+  },
+  "isn't": {
+    "idn'": 1,
+    "ins't": 1,
+    "is'nt": 1,
+    "isnt": 2
+  },
+  "iso": {
+    "isoe": 1
+  },
+  "issue": {
+    "issure": 1,
+    "ussye": 1
+  },
+  "issues": {
+    "isssues": 1
+  },
+  "it": {
+    "e": 1,
+    "i": 2,
+    "id": 2,
+    "ir": 4,
+    "irt": 1,
+    "is": 4,
+    "its": 1,
+    "iy": 2,
+    "me": 1,
+    "ot": 1,
+    "sit": 1,
+    "tg": 1,
+    "ti": 1,
+    "tit": 1,
+    "uir": 1,
+    "ur": 1,
+    "ut": 3
+  },
+  "itchy": {
+    "itchu": 1
+  },
+  "its": {
+    "is": 4,
+    "is;s": 1,
+    "it": 1,
+    "it;s": 2,
+    "itd": 1,
+    "ite": 1,
+    "its'": 1,
+    "itss": 1
+  },
+  "jammies": {
+    "jamies": 1
+  },
+  "jan": {
+    "han": 1,
+    "kan": 1
+  },
+  "jay": {
+    "ajay": 1,
+    "hau": 1,
+    "hjay": 1,
+    "jau": 3
+  },
+  "jerk": {
+    "jerl": 3,
+    "kerk": 1
+  },
+  "jewelry": {
+    "jewlery": 1
+  },
+  "job": {
+    "hob": 1
+  },
+  "john": {
+    "fohn": 1,
+    "gjogn": 1,
+    "hohn": 1,
+    "hon": 1,
+    "hotn": 1,
+    "jogn": 2,
+    "jognt": 1,
+    "joh": 1,
+    "johm": 1,
+    "johyn": 1,
+    "jpin": 1
+  },
+  "join": {
+    "ajoin": 1,
+    "jouin": 1,
+    "jpin": 1
+  },
+  "judging": {
+    "ejudging": 1,
+    "jduging": 1,
+    "juding": 3,
+    "jusging": 1
+  },
+  "juice": {
+    "huice": 1,
+    "juicei": 1,
+    "juioce": 1
+  },
+  "julia": {
+    "jklia": 1
+  },
+  "junk": {
+    "jujk": 1
+  },
+  "just": {
+    "jidt": 1,
+    "jusr": 1,
+    "jusy": 1,
+    "juty": 1,
+    "juust": 1,
+    "ust": 1
+  },
+  "keep": {
+    "jeep": 1,
+    "keeo": 2,
+    "kepp": 1,
+    "kieep": 1,
+    "lee": 1
+  },
+  "ken": {
+    "jem": 1,
+    "len": 1,
+    "lwn": 1
+  },
+  "key": {
+    "iey": 1,
+    "leu": 1
+  },
+  "kind": {
+    "kinds": 1
+  },
+  "kiss": {
+    "kis": 1
+  },
+  "knitting": {
+    "kntting": 1
+  },
+  "know": {
+    "dknow": 1,
+    "kmow": 1,
+    "knkow": 1,
+    "kno": 1,
+    "knwo": 1,
+    "kow": 1
+  },
+  "lake": {
+    "alke": 1,
+    "lakw": 1,
+    "lsake": 1,
+    "make": 1
+  },
+  "last": {
+    "lasty": 2,
+    "lst": 3
+  },
+  "lately": {
+    "laely": 1
+  },
+  "leakage": {
+    "leakinage": 1
+  },
+  "leaking": {
+    "leakiing": 1
+  },
+  "learn": {
+    "letan": 1
+  },
+  "leave": {
+    "leace": 1
+  },
+  "left": {
+    "keft": 1,
+    "lef": 1,
+    "leftt": 1
+  },
+  "leg": {
+    "legs": 1
+  },
+  "legs": {
+    "lrgs": 1
+  },
+  "less": {
+    "les": 1
+  },
+  "let": {
+    "elet": 1,
+    "jer": 1,
+    "ler": 1,
+    "lret": 1
+  },
+  "level": {
+    "lebel": 1,
+    "leevel": 1
+  },
+  "lift": {
+    "life": 1
+  },
+  "like": {
+    "lie": 1,
+    "liek": 2,
+    "lime": 1,
+    "llke": 1,
+    "loke": 2,
+    "oike": 1
+  },
+  "liked": {
+    "likeds": 1
+  },
+  "likely": {
+    "dlikely": 1,
+    "liekly": 2,
+    "lihelt": 1,
+    "likeyl": 1
+  },
+  "likes": {
+    "like": 1
+  },
+  "line": {
+    "kine": 1
+  },
+  "listened": {
+    "listemed": 1
+  },
+  "little": {
+    "litte": 1,
+    "littel": 1
+  },
+  "long": {
+    "aoing": 1,
+    "lon": 1
+  },
+  "longer": {
+    "lomger": 1
+  },
+  "look": {
+    "loook": 1
+  },
+  "looking": {
+    "lookig": 1,
+    "lookinh": 1,
+    "lookung": 1
+  },
+  "looks": {
+    "lioks": 1,
+    "look": 1,
+    "lookd": 1,
+    "loolk": 1,
+    "loos": 1
+  },
+  "loosely": {
+    "looselyi": 1
+  },
+  "loosening": {
+    "loosenin": 1
+  },
+  "losing": {
+    "losig": 1
+  },
+  "lot": {
+    "lor": 1
+  },
+  "lots": {
+    "los": 1
+  },
+  "lousy": {
+    "ousy": 1
+  },
+  "love": {
+    "libe": 1,
+    "live": 2,
+    "lve": 1
+  },
+  "lunch": {
+    "kunch": 1,
+    "linch": 1,
+    "linvh": 1,
+    "lubvh": 1,
+    "luch": 1,
+    "lunkh": 1,
+    "luunch": 1
+  },
+  "machine": {
+    "mahine": 1
+  },
+  "made": {
+    "mad": 1
+  },
+  "main": {
+    "maine": 1
+  },
+  "maker": {
+    "make": 1
+  },
+  "makes": {
+    "make": 1
+  },
+  "making": {
+    "makimg": 2
+  },
+  "manage": {
+    "mange": 1,
+    "mmanage": 1
+  },
+  "many": {
+    "amny": 1
+  },
+  "mary": {
+    "aty": 1,
+    "many": 1,
+    "marey": 1,
+    "maty": 1,
+    "maub": 1,
+    "mayr": 1,
+    "mety": 1
+  },
+  "mask": {
+    "maskk": 1,
+    "massk": 1,
+    "msk": 1
+  },
+  "material": {
+    "materia": 1,
+    "materiak": 1,
+    "materiel": 1,
+    "materjiakl": 1,
+    "materual": 1,
+    "mayerial": 1,
+    "meterial": 1
+  },
+  "mattresses": {
+    "matresses": 1
+  },
+  "mavis": {
+    "mavi": 1,
+    "mavid": 1
+  },
+  "may": {
+    "y": 1
+  },
+  "maybe": {
+    "mabe": 1,
+    "mayb": 1,
+    "maybr": 2,
+    "maybre": 2,
+    "mayee": 1,
+    "mybe": 1
+  },
+  "me": {
+    "a": 1,
+    "e": 4,
+    "em": 2,
+    "mek": 1,
+    "mr": 2,
+    "mre": 1,
+    "mw": 1,
+    "ne": 1,
+    "tme": 1,
+    "ye": 1
+  },
+  "meet": {
+    "mee": 1,
+    "meed": 1,
+    "meer": 1
+  },
+  "meeting": {
+    "meetin": 1,
+    "meetoing": 1
+  },
+  "mentioned": {
+    "entioned": 1,
+    "mentioed": 1,
+    "mention": 1,
+    "mentionrd": 1
+  },
+  "message": {
+    "essafe": 1,
+    "medsage": 1,
+    "meessahe": 1,
+    "mesage": 1,
+    "messge": 1
+  },
+  "methylprednisolone": {
+    "methylprednisolon": 1
+  },
+  "might": {
+    "mioght": 1,
+    "mught": 1
+  },
+  "migration": {
+    "miftration": 1,
+    "migratuon": 1,
+    "mingaration": 1
+  },
+  "million": {
+    "milion": 1
+  },
+  "mimi": {
+    "him": 1
+  },
+  "mineral": {
+    "minerl": 1
+  },
+  "minimal": {
+    "minmal": 1
+  },
+  "minute": {
+    "miute": 1
+  },
+  "missed": {
+    "misssed": 1
+  },
+  "mixture": {
+    "miture": 1
+  },
+  "moderate": {
+    "moderte": 1
+  },
+  "modify": {
+    "modifiy": 1
+  },
+  "monday": {
+    "wmonday": 1
+  },
+  "money": {
+    "miney": 1,
+    "moeny": 1,
+    "monety": 1,
+    "niney": 1,
+    "oney": 2
+  },
+  "month": {
+    "minth": 1,
+    "mointh": 1,
+    "montg": 1
+  },
+  "mood": {
+    "mmod": 1,
+    "modd": 1,
+    "moood": 1
+  },
+  "more": {
+    "fore": 1,
+    "m0re": 1,
+    "mere": 1,
+    "miore": 1,
+    "mmore": 1,
+    "moe": 1,
+    "moere": 1,
+    "mor": 1,
+    "moret": 1,
+    "mote": 1,
+    "mpore": 1,
+    "mpre": 1,
+    "mrie": 1,
+    "ore": 1
+  },
+  "morning": {
+    "moening": 1,
+    "moriinf": 1,
+    "morinf": 1,
+    "moring": 1,
+    "morining": 1,
+    "morninng": 1,
+    "mprning": 1,
+    "nrning": 1
+  },
+  "mortgage": {
+    "mortage": 1
+  },
+  "move": {
+    "maove": 1,
+    "mive": 1,
+    "moce": 1,
+    "monver": 2,
+    "movej": 1
+  },
+  "moved": {
+    "move": 1
+  },
+  "moving": {
+    "movin": 1
+  },
+  "much": {
+    "muc": 1
+  },
+  "mucus": {
+    "mucusi": 1
+  },
+  "muddled": {
+    "muddles": 1
+  },
+  "music": {
+    "mmusic": 1
+  },
+  "must": {
+    "ist": 1,
+    "msut": 1,
+    "musr": 1,
+    "musy": 1,
+    "nust": 1
+  },
+  "my": {
+    "m": 1,
+    "me": 3,
+    "mmy": 2,
+    "mt": 9,
+    "mu": 3,
+    "muy": 3,
+    "my6": 1,
+    "mys": 1,
+    "myu": 2,
+    "ny": 1,
+    "tmy": 2,
+    "u": 2,
+    "y": 14
+  },
+  "name": {
+    "aname": 1
+  },
+  "natalie": {
+    "mayalie": 1,
+    "naralir": 1,
+    "natalkie": 1,
+    "natelie": 1,
+    "natlaie": 1,
+    "tatalie": 1
+  },
+  "nauseous": {
+    "auseous": 1,
+    "naseopus": 1,
+    "nuseous": 1
+  },
+  "nebulizer": {
+    "ebulizer": 1,
+    "nebulizer1": 1
+  },
+  "necessary": {
+    "necessaey": 1,
+    "necwssaey": 1
+  },
+  "neck": {
+    "nek": 1,
+    "ntck": 1
+  },
+  "need": {
+    "beed": 1,
+    "eeed": 1,
+    "jeed": 1,
+    "meed": 2,
+    "ned": 1,
+    "nee": 5,
+    "neef": 2,
+    "neeit": 1,
+    "nref": 1,
+    "nrrd": 2,
+    "nwed": 1,
+    "nwweed": 1
+  },
+  "needs": {
+    "neds": 1
+  },
+  "neil": {
+    "heil": 1,
+    "neils": 1,
+    "nril": 1
+  },
+  "never": {
+    "nwver": 1
+  },
+  "nice": {
+    "nivr": 1
+  },
+  "nights": {
+    "ights": 1
+  },
+  "no": {
+    "2no": 1,
+    "am": 1,
+    "bi": 1,
+    "bo": 1,
+    "ni": 1,
+    "np": 2,
+    "o": 1
+  },
+  "nose": {
+    "nos": 1
+  },
+  "not": {
+    "anot": 1,
+    "fmnot": 1,
+    "mot": 1,
+    "mpt": 1,
+    "ne": 1,
+    "nir": 1,
+    "nit": 2,
+    "nlg": 1,
+    "no": 2,
+    "noret": 1,
+    "noy": 1,
+    "noyt": 1,
+    "nt": 1,
+    "ont": 1,
+    "ot": 1,
+    "tnor": 1
+  },
+  "nothing": {
+    "nothinng": 1
+  },
+  "now": {
+    "nie": 1,
+    "niow": 1,
+    "niq": 1,
+    "nnow": 1,
+    "noe": 3,
+    "onw": 1,
+    "ow": 1
+  },
+  "nozzle": {
+    "nuzzle": 1
+  },
+  "number": {
+    "bumber": 1,
+    "nnumber": 1,
+    "nomber": 1,
+    "numner": 1,
+    "numver": 3,
+    "nymber": 1
+  },
+  "occasionally": {
+    "occadionally": 1
+  },
+  "occurred": {
+    "occured": 1
+  },
+  "of": {
+    "if": 3,
+    "od": 1,
+    "ogf": 1
+  },
+  "off": {
+    "iff": 1
+  },
+  "office": {
+    "iffuce": 1,
+    "odfice": 1,
+    "offics": 1,
+    "oggice": 1
+  },
+  "ok": {
+    "ik": 1,
+    "iok": 1,
+    "is": 1,
+    "jok": 1,
+    "o": 1,
+    "of": 1,
+    "oj": 1,
+    "oka": 1,
+    "okay": 1,
+    "okw": 1,
+    "pojk": 1
+  },
+  "on": {
+    "an": 2,
+    "ib": 2,
+    "ibn": 1,
+    "in": 5,
+    "ina": 1,
+    "ion": 1,
+    "n": 1,
+    "o": 1,
+    "om": 1,
+    "omn": 1,
+    "one": 1,
+    "opm": 1,
+    "pn": 1,
+    "pna": 1,
+    "you": 1
+  },
+  "one": {
+    "cone": 1,
+    "ibe": 1,
+    "in": 1,
+    "oe": 1,
+    "on": 1,
+    "onr": 1,
+    "oune": 1
+  },
+  "only": {
+    "onlt": 1
+  },
+  "opposition": {
+    "oposition": 1,
+    "oppositiion": 1,
+    "oppositio": 1
+  },
+  "optician": {
+    "optiician": 1
+  },
+  "or": {
+    "a": 1,
+    "aor": 1,
+    "are": 1,
+    "ir": 1,
+    "onr": 1
+  },
+  "oranges": {
+    "ornages": 1
+  },
+  "organizing": {
+    "oreganizing": 1
+  },
+  "other": {
+    "othere": 1,
+    "pother": 1
+  },
+  "others": {
+    "hters": 1,
+    "orhers": 1,
+    "ortheers": 1,
+    "otehrs": 1,
+    "thers": 1
+  },
+  "our": {
+    "ou": 1,
+    "ouer": 1,
+    "out": 3,
+    "your": 1
+  },
+  "ours": {
+    "oiurd": 1,
+    "oudrs": 1,
+    "our": 2,
+    "ourd": 1,
+    "outs": 1,
+    "rours": 1,
+    "yours": 1
+  },
+  "out": {
+    "oit": 1,
+    "oujt": 1,
+    "our": 1
+  },
+  "over": {
+    "liover": 1,
+    "ober": 3,
+    "ocer": 2,
+    "ocver": 1,
+    "ofer": 1,
+    "ofver": 1,
+    "ovver": 1,
+    "tover": 1
+  },
+  "overwhelm": {
+    "pverwhelm": 1
+  },
+  "packing": {
+    "packinng": 1
+  },
+  "pain": {
+    "ain": 4,
+    "oain": 1,
+    "paiin": 1,
+    "paij": 1,
+    "paindn": 1
+  },
+  "painful": {
+    "painfiul": 1
+  },
+  "parceled": {
+    "parcelled": 1
+  },
+  "participate": {
+    "articpate": 2,
+    "partucipate": 1
+  },
+  "peed": {
+    "pee": 1
+  },
+  "performer": {
+    "peformere": 1
+  },
+  "permanently": {
+    "permanenetly": 1
+  },
+  "ph": {
+    "pvh": 1
+  },
+  "pharmacy": {
+    "pharmay": 1,
+    "ppharmacy": 1
+  },
+  "phlegm": {
+    "phlwgm": 1
+  },
+  "phone": {
+    "pnone": 1
+  },
+  "physically": {
+    "phsically": 1
+  },
+  "pillow": {
+    "pilllow": 1
+  },
+  "plan": {
+    "lan": 2
+  },
+  "plane": {
+    "okane": 1,
+    "place": 1,
+    "plance": 1
+  },
+  "planning": {
+    "palnning": 1,
+    "planninfg": 1,
+    "pllanning": 2
+  },
+  "plastic": {
+    "plssic": 1
+  },
+  "plate": {
+    "plaste": 1
+  },
+  "playing": {
+    "laying": 1,
+    "llaying": 1,
+    "p;ating": 1,
+    "payaing": 1,
+    "paying": 1,
+    "plainf": 1,
+    "plating": 1,
+    "playinh": 1
+  },
+  "please": {
+    "lease": 1,
+    "okease": 2,
+    "p;ease": 1,
+    "pease": 1,
+    "pleadse": 1,
+    "pleas": 1,
+    "pleased": 1,
+    "pleasse": 1,
+    "pleaswe": 1,
+    "plwasr": 1
+  },
+  "plenty": {
+    "lednty": 1,
+    "plenrty": 1,
+    "plentl": 1,
+    "plentu": 1,
+    "pleyny": 1,
+    "plnety": 1
+  },
+  "plugged": {
+    "pligged": 1
+  },
+  "pooled": {
+    "piooled": 1,
+    "ploled": 1
+  },
+  "pooped": {
+    "poopoed": 1
+  },
+  "portland": {
+    "oortland": 1,
+    "partland": 1,
+    "portnland": 1,
+    "portyland": 1
+  },
+  "position": {
+    "pposition": 1
+  },
+  "positive": {
+    "poditiver": 1,
+    "positibe": 1,
+    "positice": 2,
+    "positite": 1,
+    "postive": 1,
+    "postivie": 1,
+    "posutive": 1
+  },
+  "possible": {
+    "oissible": 1,
+    "posoible": 1,
+    "psoossible": 1
+  },
+  "posted": {
+    "oosred": 1,
+    "posred": 1,
+    "potsed": 1,
+    "pseted": 2
+  },
+  "power": {
+    "powe": 1,
+    "pwer": 3
+  },
+  "practically": {
+    "pratically": 1
+  },
+  "practitioners": {
+    "practioners": 1
+  },
+  "prescription": {
+    "presciption": 1
+  },
+  "pressure": {
+    "oeessure": 1,
+    "pressire": 1,
+    "pressrrue": 1,
+    "presssure": 2
+  },
+  "prior": {
+    "piror": 1,
+    "proir": 1
+  },
+  "prius": {
+    "press": 1
+  },
+  "probably": {
+    "ptobably": 1
+  },
+  "problem": {
+    "prioblen": 1,
+    "probelm": 1,
+    "probglem": 1,
+    "problrm": 1,
+    "provlen": 1,
+    "prpblem": 1
+  },
+  "progress": {
+    "progtess": 1
+  },
+  "promotion": {
+    "promotinn": 1
+  },
+  "prompt": {
+    "pronpt": 1
+  },
+  "properly": {
+    "propertly": 1
+  },
+  "proposal": {
+    "oporoposal": 1,
+    "oroposal": 1,
+    "propadsal": 1
+  },
+  "propose": {
+    "propsse": 1
+  },
+  "pseudofed": {
+    "pseudefed": 1
+  },
+  "pull": {
+    "oill": 1,
+    "pill": 2
+  },
+  "pulleys": {
+    "oulleys": 1
+  },
+  "pulse": {
+    "pusel": 1
+  },
+  "pump": {
+    "bump": 1
+  },
+  "purpose": {
+    "ourpose": 1,
+    "prupose": 1
+  },
+  "purse": {
+    "putse": 1
+  },
+  "pursuing": {
+    "persuing": 1
+  },
+  "puzzle": {
+    "puzle": 1
+  },
+  "queen": {
+    "queenn": 1
+  },
+  "question": {
+    "questuion": 1
+  },
+  "quick": {
+    "quaik": 1,
+    "quivk": 1
+  },
+  "quite": {
+    "quit": 1
+  },
+  "raccoons": {
+    "racoons": 1
+  },
+  "rainy": {
+    "rainyh": 1
+  },
+  "reading": {
+    "readig": 1
+  },
+  "readjustment": {
+    "readjustmen": 1
+  },
+  "reads": {
+    "reafds": 1,
+    "reafs": 2
+  },
+  "ready": {
+    "resdy": 1
+  },
+  "really": {
+    "ready": 2,
+    "realliy": 1,
+    "reallyu": 1,
+    "rrally": 1
+  },
+  "reconnaissance": {
+    "reconnaisance": 1
+  },
+  "red": {
+    "ered": 1
+  },
+  "reflux": {
+    "relfux": 1,
+    "relux": 2
+  },
+  "regularly": {
+    "regularlky": 1
+  },
+  "remember": {
+    "reemer": 1,
+    "remembere": 1,
+    "rememer": 2,
+    "temember": 1
+  },
+  "reply": {
+    "repuy": 1
+  },
+  "report": {
+    "reoirt": 1,
+    "reort": 1,
+    "tepost": 1
+  },
+  "reproduce": {
+    "reprocude": 1
+  },
+  "request": {
+    "arequest": 1,
+    "dreaquest": 1,
+    "erquest": 1,
+    "reauest": 1,
+    "reqiest": 1,
+    "reqist": 1,
+    "reuqest": 1,
+    "rewuest": 2
+  },
+  "requiem": {
+    "requeiem": 1
+  },
+  "resend": {
+    "eesend": 1,
+    "resent": 1,
+    "seresend": 1,
+    "sresend": 1
+  },
+  "rest": {
+    "res": 1
+  },
+  "return": {
+    "retirn": 2,
+    "retudn": 1,
+    "retunr": 1
+  },
+  "review": {
+    "rebiew": 1,
+    "rebview": 1,
+    "reviewn": 1,
+    "revire": 1,
+    "reviwe": 1,
+    "ureview": 1
+  },
+  "revise": {
+    "advise": 1,
+    "rebise": 1,
+    "reivse": 1,
+    "revics": 1,
+    "revide": 1,
+    "revoise": 1
+  },
+  "right": {
+    "rifht": 1,
+    "rigjt": 1,
+    "rught": 2
+  },
+  "ringing": {
+    "rungung": 1,
+    "tonging": 1
+  },
+  "rip": {
+    "ip": 2,
+    "rio": 1,
+    "roip": 1,
+    "rop": 1,
+    "rup": 1,
+    "tip": 1
+  },
+  "rocks": {
+    "rockes": 1,
+    "rovkd": 1,
+    "roxks": 1
+  },
+  "rome": {
+    "roma": 1
+  },
+  "ruling": {
+    "rulig": 1
+  },
+  "rumbling": {
+    "rublin": 1
+  },
+  "sample": {
+    "sampel": 1
+  },
+  "scariest": {
+    "scaariest": 1,
+    "scaiest": 1
+  },
+  "scholarship": {
+    "scholarshp": 1
+  },
+  "school": {
+    "scbool": 1,
+    "schiil": 1,
+    "schol": 1,
+    "schoool": 1,
+    "scjpool": 1
+  },
+  "scoop": {
+    "scoup": 1
+  },
+  "scooping": {
+    "scoooping": 1
+  },
+  "scrunched": {
+    "schrunched": 1
+  },
+  "sculptural": {
+    "scuptural": 1
+  },
+  "second": {
+    "ssecond": 1
+  },
+  "see": {
+    "ee": 1,
+    "ssee": 1
+  },
+  "seem": {
+    "see": 1
+  },
+  "seemed": {
+    "eemed": 1
+  },
+  "seems": {
+    "seem": 1,
+    "seens": 1,
+    "sees": 1,
+    "seesm": 1,
+    "semms": 1
+  },
+  "seltzer": {
+    "selzer": 1
+  },
+  "send": {
+    "saend": 1,
+    "sem": 1,
+    "semd": 1,
+    "senf": 1
+  },
+  "sensation": {
+    "sensastion": 1
+  },
+  "sense": {
+    "sens": 1
+  },
+  "sensitive": {
+    "sensative": 1,
+    "sensitibe": 1,
+    "sensitiie": 1,
+    "sensityve": 1,
+    "senstivie": 1,
+    "sinsitives": 1,
+    "snensitive": 1
+  },
+  "sent": {
+    "sdrnt": 1,
+    "sebt": 1,
+    "semnrt": 1,
+    "seng": 1,
+    "went": 1
+  },
+  "session": {
+    "ession": 1,
+    "sesssion": 1
+  },
+  "settles": {
+    "setlles": 1,
+    "settkes": 1
+  },
+  "sewing": {
+    "sewiing": 1
+  },
+  "shampoo": {
+    "shanpoo": 1
+  },
+  "she": {
+    "her": 1,
+    "kshe": 1,
+    "sdhe": 1,
+    "shr": 2,
+    "shwe": 1,
+    "sje": 2,
+    "ske": 1,
+    "skr": 1,
+    "whe": 1
+  },
+  "shins": {
+    "dhins": 1
+  },
+  "shoe": {
+    "shoie": 1
+  },
+  "short": {
+    "shortt": 1,
+    "shsort": 1
+  },
+  "should": {
+    "dhoul": 1,
+    "shiyld": 1,
+    "shoiuld": 1,
+    "shoudl": 4,
+    "shoul": 1,
+    "shouod": 1,
+    "sjhoulfd": 1,
+    "sould": 1
+  },
+  "show": {
+    "shiow": 1,
+    "shpw": 1
+  },
+  "shrapnel": {
+    "schrapnel": 3
+  },
+  "sign": {
+    "sifh": 1,
+    "sighn": 1
+  },
+  "silly": {
+    "ailly": 1,
+    "dillty": 1,
+    "dilly": 2,
+    "sillt": 1
+  },
+  "sit": {
+    "situ": 1
+  },
+  "site": {
+    "sit": 1
+  },
+  "sitter": {
+    "sirrtter": 1,
+    "sistter": 1,
+    "sotter": 1
+  },
+  "sitting": {
+    "sittig": 1,
+    "sittimg": 1
+  },
+  "skews": {
+    "scews": 1
+  },
+  "slash": {
+    "splash": 1
+  },
+  "slept": {
+    "sleo": 1,
+    "slep": 1
+  },
+  "slumped": {
+    "slimped": 1
+  },
+  "so": {
+    "do": 2,
+    "dso": 1,
+    "oss": 1,
+    "si": 1,
+    "wo": 1
+  },
+  "some": {
+    "come": 1,
+    "csome": 1,
+    "so": 1,
+    "somr": 1
+  },
+  "someone": {
+    "somone": 1
+  },
+  "something": {
+    "sojethig": 1,
+    "somethinf": 1,
+    "someting": 1,
+    "sometjiing": 1,
+    "somthing": 2
+  },
+  "sometimes": {
+    "sometime": 1
+  },
+  "soon": {
+    "doon": 1,
+    "oon": 1,
+    "seen": 1,
+    "siin": 1,
+    "soo": 1,
+    "soom": 2,
+    "soonm": 1,
+    "soons": 1,
+    "sppn": 1,
+    "ssoon": 1
+  },
+  "sorry": {
+    "sorrt": 2,
+    "sorruy": 1,
+    "sory": 1,
+    "sosrry": 1
+  },
+  "sounds": {
+    "dsounds": 1,
+    "ounds": 1,
+    "siynds": 1,
+    "soinds": 1,
+    "soounds": 1,
+    "soudns": 1,
+    "sound": 1,
+    "spunds": 1
+  },
+  "speak": {
+    "zpeak": 1
+  },
+  "speaker": {
+    "spraker": 1
+  },
+  "special": {
+    "secial": 1,
+    "specual": 1
+  },
+  "specific": {
+    "soecicic": 1,
+    "specfic": 1
+  },
+  "specify": {
+    "specifiy": 1
+  },
+  "speechless": {
+    "dspeechless": 1,
+    "speachless": 2,
+    "speeachless": 1,
+    "speech;ess": 1
+  },
+  "spotify": {
+    "sodify": 1,
+    "spodify": 1
+  },
+  "spritz": {
+    "spsritz": 1,
+    "stritz": 1
+  },
+  "stands": {
+    "stacs": 1,
+    "syands": 1
+  },
+  "stans": {
+    "stabs": 1,
+    "stan": 2,
+    "stans'": 1,
+    "stas": 1
+  },
+  "started": {
+    "statted": 1,
+    "strted": 1,
+    "tarted": 1
+  },
+  "still": {
+    "arill": 1,
+    "stikk": 1,
+    "stull": 2,
+    "tsill": 1
+  },
+  "stomach": {
+    "stoach": 1,
+    "stomah": 1,
+    "tomach": 1
+  },
+  "stop": {
+    "spot": 1
+  },
+  "stove": {
+    "stovr": 1
+  },
+  "strata": {
+    "stratas": 1
+  },
+  "street": {
+    "streeet": 1
+  },
+  "strength": {
+    "stength": 1,
+    "strenth": 1
+  },
+  "stretcher": {
+    "tretcher": 1
+  },
+  "substitute": {
+    "subsstitute": 1
+  },
+  "success": {
+    "siccess": 1
+  },
+  "such": {
+    "ssucha": 1
+  },
+  "suction": {
+    "suctionn": 1
+  },
+  "suggest": {
+    "siggest": 1,
+    "suffest": 2,
+    "suggets": 1
+  },
+  "sunshine": {
+    "sunshines": 1
+  },
+  "super": {
+    "suoer": 1,
+    "uper": 1
+  },
+  "sure": {
+    "aure": 1,
+    "dyre": 1,
+    "shure": 1,
+    "sue": 1,
+    "sute": 1,
+    "ure": 2
+  },
+  "surprise": {
+    "rsurprise": 1,
+    "sorprise": 1,
+    "suprise": 3,
+    "surpris": 1
+  },
+  "surprising": {
+    "surpriixing": 1
+  },
+  "sweater": {
+    "sweaster": 1
+  },
+  "system": {
+    "syste": 1
+  },
+  "systems": {
+    "ststems": 1,
+    "sustems": 1
+  },
+  "table": {
+    "taable": 1
+  },
+  "take": {
+    "rake": 1,
+    "takea": 1,
+    "tale": 1,
+    "talwe": 1,
+    "tqke": 1
+  },
+  "taking": {
+    "aking": 1,
+    "tajking": 1,
+    "talikng": 1,
+    "thaking": 1
+  },
+  "talk": {
+    "ralk": 1,
+    "ta;l": 1,
+    "talke": 1,
+    "tlalk": 1,
+    "tslk": 1
+  },
+  "talked": {
+    "ta;lked": 1,
+    "tal;ed": 1,
+    "taljed": 1,
+    "tlaked": 1,
+    "tslked": 1
+  },
+  "tapes": {
+    "yapes": 1
+  },
+  "tell": {
+    "rwll": 1,
+    "te;;": 1,
+    "tekk": 1,
+    "tel": 1,
+    "tll": 1
+  },
+  "temporary": {
+    "teporary": 1
+  },
+  "terms": {
+    "germs": 1
+  },
+  "thai": {
+    "rhat": 1,
+    "that": 2,
+    "thau": 2
+  },
+  "thank": {
+    "thanks": 1,
+    "thanl": 1
+  },
+  "thanks": {
+    "rhanks": 1,
+    "tahnks": 1,
+    "tgansks": 1,
+    "thabks": 1,
+    "thamls": 1,
+    "thand": 1,
+    "thanhs": 1,
+    "thankds": 1,
+    "thanlks": 1,
+    "thanls": 1,
+    "thansk": 1,
+    "thasnkd": 1,
+    "thatnks": 1,
+    "thsnks": 1
+  },
+  "thanksgiving": {
+    "thanksgiviig": 1
+  },
+  "that": {
+    "ght": 1,
+    "htat": 2,
+    "rhat": 2,
+    "tgat": 1,
+    "thaat": 1,
+    "thar": 3,
+    "thaty": 1,
+    "thst": 2,
+    "tht": 3,
+    "tjat": 1,
+    "yjat": 1
+  },
+  "thats": {
+    "ithats": 1,
+    "that": 3,
+    "thts": 1
+  },
+  "the": {
+    "eh": 1,
+    "h": 1,
+    "ithe": 1,
+    "rge": 1,
+    "rhe": 1,
+    "rhw": 1,
+    "t": 1,
+    "tbe": 3,
+    "teh": 2,
+    "tge": 1,
+    "th": 8,
+    "tha": 1,
+    "that": 1,
+    "theb": 1,
+    "ther": 2,
+    "thr": 9,
+    "thre": 1,
+    "tje": 1,
+    "trhe": 1,
+    "tyhe": 1,
+    "yhe": 1
+  },
+  "their": {
+    "thweir": 1
+  },
+  "them": {
+    "tyhem": 1
+  },
+  "there": {
+    "here": 2,
+    "htere": 1,
+    "othere": 1,
+    "rhere": 1,
+    "rthere": 1,
+    "tehre": 1,
+    "tgere": 1,
+    "thee": 1,
+    "theere": 2,
+    "their": 1,
+    "ther": 2,
+    "therer": 1,
+    "thhere": 1,
+    "threr": 1,
+    "uthere": 1
+  },
+  "theres": {
+    "therees": 1
+  },
+  "they": {
+    "dthey": 1,
+    "thaey": 1,
+    "that": 1,
+    "the": 2,
+    "ther": 1,
+    "thet": 2,
+    "theu": 1,
+    "theya": 1
+  },
+  "they're": {
+    "theyre": 5
+  },
+  "things": {
+    "tjhings": 1
+  },
+  "think": {
+    "hink": 1,
+    "kthik": 1,
+    "rthimnk": 1,
+    "thhinj": 1,
+    "thik": 4,
+    "thimk": 1,
+    "thin": 10,
+    "thini": 1,
+    "thinj": 2,
+    "thinke": 2,
+    "thinkk": 1,
+    "thinl": 1,
+    "thnk": 2,
+    "thunk": 1,
+    "tyhink": 1,
+    "yhink": 1
+  },
+  "thinking": {
+    "thining": 1
+  },
+  "third": {
+    "thierd": 1,
+    "thired": 1
+  },
+  "this": {
+    "is": 1,
+    "rhis": 1,
+    "rhos": 1,
+    "rthisd": 1,
+    "tha": 1,
+    "thais": 1,
+    "the": 2,
+    "theid": 1,
+    "theis": 2,
+    "thi": 1,
+    "thid": 3,
+    "thids": 1,
+    "thiis": 1,
+    "thisd": 1,
+    "thkids": 1,
+    "thois": 1,
+    "thos": 2,
+    "thsi": 1,
+    "thus": 4,
+    "tjis": 1,
+    "tjos": 2,
+    "tyhid": 1,
+    "yhis": 3,
+    "ythis": 1
+  },
+  "though": {
+    "thogh": 1
+  },
+  "thought": {
+    "thoght": 1,
+    "though": 1,
+    "toought": 1
+  },
+  "thursday": {
+    "thirsday": 2,
+    "thrusday": 1,
+    "thurday": 1,
+    "thurdsaay": 1,
+    "thursdat": 1,
+    "thutsdat": 1
+  },
+  "tied": {
+    "died": 1,
+    "rted": 1,
+    "tird": 1,
+    "tiwsd": 1
+  },
+  "time": {
+    "ti": 1,
+    "tie": 1,
+    "tiem": 2,
+    "tine": 1,
+    "tyime": 1,
+    "yimr": 1
+  },
+  "times": {
+    "time": 1
+  },
+  "tired": {
+    "tireyd": 1
+  },
+  "to": {
+    "an": 1,
+    "fo": 1,
+    "o": 2,
+    "ot": 1,
+    "ri": 1,
+    "ro": 6,
+    "rto": 2,
+    "t0": 1,
+    "tho": 1,
+    "ti": 9,
+    "tio": 1,
+    "tipo": 1,
+    "too": 1,
+    "tp": 4,
+    "yo": 3,
+    "you": 1,
+    "yto": 1
+  },
+  "today": {
+    "riday": 1,
+    "tidau": 1,
+    "toaay": 1,
+    "tod": 1,
+    "todat": 2,
+    "todau": 1,
+    "tofday": 1,
+    "tosday": 1
+  },
+  "together": {
+    "toghethere": 1
+  },
+  "told": {
+    "yold": 1
+  },
+  "tomorrow": {
+    "timirrow": 1,
+    "tomoorow": 1,
+    "tomorow": 1,
+    "tomorroe": 1,
+    "tomrorrow": 1,
+    "tomrrow": 2
+  },
+  "tonight": {
+    "tonighrt": 1
+  },
+  "too": {
+    "dtoo": 1,
+    "good": 1,
+    "hoo": 1,
+    "tii": 2,
+    "to": 3,
+    "tooo": 1,
+    "toso": 1
+  },
+  "toscanini": {
+    "tocanini": 1
+  },
+  "totally": {
+    "toally": 1
+  },
+  "town": {
+    "rown": 1
+  },
+  "traffic": {
+    "ctraffic": 1,
+    "raffic": 1,
+    "traffiv": 2
+  },
+  "traveling": {
+    "travelling": 4
+  },
+  "travis": {
+    "trabvis": 1,
+    "tracis": 2,
+    "tyravis": 1
+  },
+  "tree": {
+    "teree": 1
+  },
+  "tricks": {
+    "trick": 1
+  },
+  "trip": {
+    "trkp": 1,
+    "trop": 1,
+    "trp": 1,
+    "truip": 1,
+    "trup": 1,
+    "tyrip": 1
+  },
+  "trombone": {
+    "trombon": 1
+  },
+  "try": {
+    "rey": 1,
+    "rty": 1,
+    "touy": 1,
+    "tru": 1,
+    "truy": 1,
+    "tryi": 1,
+    "tryy": 1
+  },
+  "trying": {
+    "rruing": 1,
+    "trint": 1,
+    "truing": 2,
+    "tryig": 1
+  },
+  "tube": {
+    "tuber": 1
+  },
+  "tummy": {
+    "tummmy": 1
+  },
+  "turnaround": {
+    "turnaroind": 1,
+    "turnarouns": 1,
+    "turnaroynd": 1,
+    "turnatound": 1,
+    "tyrnaround": 1
+  },
+  "turning": {
+    "turnong": 1
+  },
+  "typing": {
+    "typimg": 1
+  },
+  "uber": {
+    "ubre": 1
+  },
+  "uncomfortably": {
+    "uncomfortabbly": 1
+  },
+  "under": {
+    "inder": 1
+  },
+  "understand": {
+    "undersand": 1,
+    "undertand": 1
+  },
+  "understood": {
+    "inderstood": 2,
+    "udnerstood": 1,
+    "understad": 1,
+    "understodo": 1,
+    "understoos": 1,
+    "unnderstood": 1
+  },
+  "undulation": {
+    "indulation": 1
+  },
+  "unenergetic": {
+    "unenegetic": 1
+  },
+  "unless": {
+    "uness": 1
+  },
+  "unpredictably": {
+    "unpredictabely": 1
+  },
+  "until": {
+    "intil": 1,
+    "intin": 1,
+    "onril": 1,
+    "til": 1,
+    "ubntil": 1,
+    "uintil": 1,
+    "untill": 1,
+    "untuill": 1,
+    "untul": 1,
+    "uyntil": 1,
+    "wuntil": 1
+  },
+  "up": {
+    "aup": 1,
+    "hup": 1,
+    "io": 2,
+    "ip": 3,
+    "iu": 1,
+    "iup": 2,
+    "p": 2,
+    "u": 2,
+    "uip": 1,
+    "uo": 5,
+    "uop": 2,
+    "uyp": 1,
+    "yo": 2
+  },
+  "upset": {
+    "upsset": 1
+  },
+  "us": {
+    "id": 1,
+    "os": 1,
+    "s": 1,
+    "ud": 1
+  },
+  "use": {
+    "usse": 1
+  },
+  "used": {
+    "iused": 1
+  },
+  "usual": {
+    "usua": 1
+  },
+  "usually": {
+    "usully": 1
+  },
+  "vancouver": {
+    "vancourver": 1
+  },
+  "variety": {
+    "varuety": 1
+  },
+  "various": {
+    "varioius": 1
+  },
+  "very": {
+    "bery": 1,
+    "ery": 1,
+    "fery": 1,
+    "nery": 1,
+    "ver": 1,
+    "vey": 1,
+    "vry": 2
+  },
+  "virus": {
+    "virusb": 1
+  },
+  "visibly": {
+    "visibliy": 1
+  },
+  "visit": {
+    "visti": 1
+  },
+  "visiting": {
+    "visitng": 1
+  },
+  "voracious": {
+    "varacious": 1
+  },
+  "wait": {
+    "cait": 1,
+    "eait": 1,
+    "wair": 1,
+    "waita": 1
+  },
+  "waiting": {
+    "eaiting": 1,
+    "waitinf": 1,
+    "waitning": 1,
+    "witing": 1
+  },
+  "walk": {
+    "walh": 1
+  },
+  "walking": {
+    "wakking": 1,
+    "waljking": 1,
+    "walkihg": 1,
+    "walkin": 1
+  },
+  "wall": {
+    "wa;;": 1
+  },
+  "want": {
+    "fant": 1,
+    "wabt": 1,
+    "wanrt": 1,
+    "wany": 1,
+    "wnat": 1,
+    "wnr": 1
+  },
+  "wanted": {
+    "wantd": 1,
+    "wantes": 1,
+    "wasnted": 1,
+    "wated": 1,
+    "watned": 1
+  },
+  "wants": {
+    "ewant": 1,
+    "wajt": 1,
+    "wanrts": 1,
+    "watns": 2,
+    "wats": 1
+  },
+  "warm": {
+    "earm": 1
+  },
+  "was": {
+    "awas": 1,
+    "ead": 1,
+    "eas": 3,
+    "ewas": 1,
+    "sas": 1,
+    "wax": 1,
+    "way": 1,
+    "ws": 2,
+    "wss": 1
+  },
+  "wasn't": {
+    "wasnt": 7,
+    "wasnt'": 2
+  },
+  "watch": {
+    "eatch": 1,
+    "eathh": 1,
+    "watc": 1,
+    "watcj": 1,
+    "wathc": 1,
+    "watvh": 1,
+    "waycn": 1
+  },
+  "water": {
+    "eater": 1
+  },
+  "way": {
+    "eat": 1,
+    "mway": 1,
+    "wart": 1,
+    "wat": 1,
+    "wau": 1,
+    "wy": 1
+  },
+  "we": {
+    "ee": 2,
+    "er": 2,
+    "ewe": 1,
+    "i": 2,
+    "owe": 1,
+    "wa": 1,
+    "wao": 1,
+    "wea": 1,
+    "well": 1,
+    "wer": 1,
+    "wew": 1,
+    "wi": 1,
+    "ywe": 1
+  },
+  "we're": {
+    "waere": 1,
+    "we'te": 1,
+    "were": 2
+  },
+  "wealthy": {
+    "welathy": 1
+  },
+  "weather": {
+    "waather": 1,
+    "weatber": 1,
+    "weathe": 1,
+    "weatjer": 1,
+    "westher": 1
+  },
+  "wednesday": {
+    "wednesdadyi": 1,
+    "wednesdaty": 1,
+    "wednestday": 1,
+    "wednrsdat": 1,
+    "wendesday": 1
+  },
+  "weeds": {
+    "weeks": 1
+  },
+  "week": {
+    "eeej": 1
+  },
+  "weeks": {
+    "week": 1
+  },
+  "well": {
+    "wee": 1,
+    "wel": 1
+  },
+  "were": {
+    "we": 1
+  },
+  "weren't": {
+    "werent": 2
+  },
+  "west": {
+    "wests": 1
+  },
+  "what": {
+    "awhay": 1,
+    "ehat": 4,
+    "ewhat": 1,
+    "ewhati": 1,
+    "ewjhat": 1,
+    "hhat": 1,
+    "hwat": 1,
+    "waht": 1,
+    "wgar": 3,
+    "wgart": 1,
+    "wgat": 2,
+    "whaat": 1,
+    "whar": 7,
+    "whart": 1,
+    "whatis": 1,
+    "whaty": 1,
+    "whay": 6,
+    "whsy": 1,
+    "wjat": 4,
+    "wjay": 1,
+    "wkau": 1,
+    "yowhat": 1
+  },
+  "whats": {
+    "ehats": 1,
+    "ewhats": 1,
+    "whar;s": 1,
+    "whars": 1,
+    "what;s": 4,
+    "whtas": 1,
+    "wjats": 1
+  },
+  "when": {
+    "whe": 1
+  },
+  "where": {
+    "awhere": 1,
+    "ehere": 1,
+    "tjere": 1,
+    "wehere": 1,
+    "wehre": 1,
+    "wghaere": 1,
+    "whrer": 1,
+    "whwee": 1
+  },
+  "whether": {
+    "eherher": 1,
+    "wether": 1,
+    "wheather": 1,
+    "wherher": 1,
+    "whther": 1
+  },
+  "which": {
+    "wjicj": 1
+  },
+  "while": {
+    "awile": 1,
+    "whle": 1,
+    "wjhile": 1
+  },
+  "whos": {
+    "whose": 1
+  },
+  "why": {
+    "whty": 1
+  },
+  "will": {
+    "eill": 4,
+    "eiwill": 1,
+    "qill": 2,
+    "waill": 1,
+    "well": 1,
+    "wikk": 1,
+    "willl": 1,
+    "woill": 1,
+    "woll": 2,
+    "wuill": 1,
+    "wull": 3
+  },
+  "window": {
+    "windows": 1
+  },
+  "wine": {
+    "eine": 1,
+    "wina": 1,
+    "winr": 1
+  },
+  "winter": {
+    "wintr": 1
+  },
+  "wise": {
+    "euse": 1,
+    "wis": 1,
+    "wose": 1
+  },
+  "with": {
+    "eith": 5,
+    "iwth": 1,
+    "twith": 1,
+    "waith": 1,
+    "weityh": 1,
+    "whith": 1,
+    "wiht": 1,
+    "wirh": 2,
+    "wit": 3,
+    "witg": 1,
+    "wity": 1,
+    "wiyh": 2,
+    "woirth": 1,
+    "wtih": 1,
+    "wutg": 1,
+    "wuth": 2
+  },
+  "won't": {
+    "wont": 3
+  },
+  "wondering": {
+    "eondering": 1,
+    "owondering": 1,
+    "womdering": 2,
+    "wondeing": 1,
+    "wonderinh": 1,
+    "wonfering": 1
+  },
+  "wood": {
+    "woof": 1,
+    "wookd": 1
+  },
+  "worked": {
+    "eworked": 1,
+    "wirjed": 1,
+    "woeded": 1,
+    "woerked": 1,
+    "worjked": 1,
+    "worken": 1,
+    "wprled": 1
+  },
+  "works": {
+    "wirks": 1,
+    "woerks": 1,
+    "woks": 1,
+    "workds": 1,
+    "worked": 1,
+    "worrkds": 1,
+    "wprkj": 1,
+    "wprks": 1
+  },
+  "worth": {
+    "with": 1
+  },
+  "worthwhile": {
+    "worthwhil": 1
+  },
+  "would": {
+    "eould": 2,
+    "eoulf": 1,
+    "oiuld": 1,
+    "should": 1,
+    "sould": 1,
+    "wiuyld": 1,
+    "wiyld": 2,
+    "wodld": 1,
+    "woud": 1,
+    "woudl": 1,
+    "woul": 1,
+    "wpuld": 1
+  },
+  "wouldn't": {
+    "wouldn": 1,
+    "wouldnt": 3
+  },
+  "wow": {
+    "wwow": 1
+  },
+  "wrong": {
+    "rong": 1,
+    "wron": 1,
+    "wrondg": 1
+  },
+  "yes": {
+    "yees": 1,
+    "yesi": 1
+  },
+  "yesterday": {
+    "uesterdau": 1,
+    "yerterday": 1,
+    "yesrerday": 1,
+    "yesterdau": 1,
+    "yesterdqay": 1,
+    "ysterday": 1
+  },
+  "yet": {
+    "eyert": 2,
+    "iey": 1,
+    "tey": 1,
+    "uet": 1,
+    "yoet": 1,
+    "you": 1
+  },
+  "yorker": {
+    "yoker": 1
+  },
+  "you": {
+    ";ou": 1,
+    "dyou": 1,
+    "hot": 1,
+    "hou": 1,
+    "hyou": 1,
+    "lyou": 2,
+    "ou": 2,
+    "ouy": 1,
+    "tiu": 1,
+    "to": 1,
+    "toi": 2,
+    "tou": 24,
+    "tou;": 1,
+    "touy": 1,
+    "toy": 1,
+    "toyou": 2,
+    "tyiou": 1,
+    "tyiu": 1,
+    "tyou": 5,
+    "uo": 1,
+    "uoi": 4,
+    "uopu": 1,
+    "uou": 23,
+    "uoui": 6,
+    "uour": 1,
+    "upu": 2,
+    "uyou": 4,
+    "wou": 1,
+    "yeout": 1,
+    "yi": 1,
+    "yiou": 1,
+    "yiu": 3,
+    "yiy": 6,
+    "yo": 12,
+    "yo9u": 1,
+    "yoiu": 5,
+    "yopu": 1,
+    "youa": 1,
+    "youi": 2,
+    "youj": 1,
+    "your": 1,
+    "youu": 1,
+    "youv": 1,
+    "ypi": 6,
+    "ypu": 4,
+    "yuo": 2,
+    "yuou": 1,
+    "yuu": 1
+  },
+  "you're": {
+    "your're": 1,
+    "youre": 17,
+    "yourre": 1
+  },
+  "you've": {
+    "youve": 1
+  },
+  "your": {
+    "tour": 1,
+    "uoir": 1,
+    "uor": 1,
+    "uour": 3,
+    "youe": 2,
+    "yout": 1,
+    "ypour": 1,
+    "ypur": 1,
+    "yuor": 1
+  }
+}
